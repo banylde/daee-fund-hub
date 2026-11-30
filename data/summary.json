@@ -4,15 +4,15 @@
   "started": true,
   "reason": null,
   "start_date": "2026-11-16",
-  "asof": "2026-11-27",
-  "updated_at": "2026-11-28 03:16",
+  "asof": "2026-11-30",
+  "updated_at": "2026-12-01 07:00",
   "timezone": "Asia/Shanghai",
   "currency": "CNY",
   "initial_cash": 5000000,
-  "nav": 0.9762277380000001,
-  "equity": 4881138.69,
+  "nav": 0.979196608,
+  "equity": 4895983.04,
   "hub_cash": 0.0,
-  "drawdown": -0.023772261999999933,
+  "drawdown": -0.02080339200000003,
   "max_drawdown": -0.03424114199999995,
   "peak_nav": 1.0,
   "weights": [
@@ -25,11 +25,11 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.29163715485412683,
-      "equity": 1423521.4,
-      "nav": 0.9490142666666666,
+      "weight": 0.291203945837198,
+      "equity": 1425729.58,
+      "nav": 0.9504863866666667,
       "cash": 3775.16,
-      "contribution": -0.015295720000000018,
+      "contribution": -0.014854083999999984,
       "official": {
         "asof": "2026-11-27",
         "holdings": [
@@ -91,16 +91,17 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.3073053431309078,
+      "weight": 0.3063736103138135,
       "equity": 1500000.0,
       "nav": 1.0,
       "cash": 1500000.0,
       "contribution": 0.0,
       "official": {
-        "asof": "2026-11-27",
+        "asof": "2026-11-30",
         "holdings": [],
         "changes": [
           "没有题材同时通过催化、梯队、容量、天数",
+          "情绪退潮，新开仓压到半仓以下（最多1只、7.5%）",
           "四王留空，不凑数"
         ]
       }
@@ -114,11 +115,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.19757526496343006,
-      "equity": 964392.27,
-      "nav": 0.96439227,
-      "cash": 651.67,
-      "contribution": -0.007121545999999996,
+      "weight": 0.19781094258038934,
+      "equity": 968479.02,
+      "nav": 0.96847902,
+      "cash": 191.92,
+      "contribution": -0.006304195999999996,
       "official": {
         "asof": "2026-11-27",
         "holdings": [
@@ -211,11 +212,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.20348223705153518,
-      "equity": 993225.02,
-      "nav": 0.99322502,
+      "weight": 0.20461150126859914,
+      "equity": 1001774.44,
+      "nav": 1.00177444,
       "cash": 326798.14,
-      "contribution": -0.0013549959999999963,
+      "contribution": 0.0003548879999999888,
       "official": {
         "asof": "2026-11-16",
         "holdings": [
@@ -279,10 +280,10 @@
     }
   ],
   "contribution": {
-    "shan": -0.015295720000000018,
+    "shan": -0.014854083999999984,
     "fire": 0.0,
-    "feng": -0.007121545999999996,
-    "lin": -0.0013549959999999963
+    "feng": -0.006304195999999996,
+    "lin": 0.0003548879999999888
   },
   "curves": [
     {
@@ -566,34 +567,65 @@
     },
     {
       "date": "2026-11-27",
-      "nav": 0.9762277380000001,
-      "drawdown": -0.023772261999999933,
-      "equity": 4881138.69,
+      "nav": 0.976763224,
+      "drawdown": -0.02323677599999996,
+      "equity": 4883816.12,
       "hub_cash": 0.0,
       "sleeves": {
         "shan": {
           "nav": 0.9490142666666666,
-          "weight": 0.29163715485412683,
+          "weight": 0.29147727208042384,
           "equity": 1423521.4
         },
         "fire": {
           "nav": 1.0,
-          "weight": 0.3073053431309078,
+          "weight": 0.3071368706649832,
           "equity": 1500000.0
         },
         "feng": {
           "nav": 0.96439227,
-          "weight": 0.19757526496343006,
+          "weight": 0.19746694926753303,
           "equity": 964392.27
         },
         "lin": {
-          "nav": 0.99322502,
-          "weight": 0.20348223705153518,
-          "equity": 993225.02
+          "nav": 0.99590245,
+          "weight": 0.20391890798705992,
+          "equity": 995902.45
         }
       },
       "hs300tr": 1.0209206492788583,
       "equity_fund": 0.9395018795669252
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 0.979196608,
+      "drawdown": -0.02080339200000003,
+      "equity": 4895983.04,
+      "hub_cash": 0.0,
+      "sleeves": {
+        "shan": {
+          "nav": 0.9504863866666667,
+          "weight": 0.291203945837198,
+          "equity": 1425729.58
+        },
+        "fire": {
+          "nav": 1.0,
+          "weight": 0.3063736103138135,
+          "equity": 1500000.0
+        },
+        "feng": {
+          "nav": 0.96847902,
+          "weight": 0.19781094258038934,
+          "equity": 968479.02
+        },
+        "lin": {
+          "nav": 1.00177444,
+          "weight": 0.20461150126859914,
+          "equity": 1001774.44
+        }
+      },
+      "hs300tr": 1.033800693502186,
+      "equity_fund": 0.9521942359947626
     }
   ],
   "benchmarks": {
@@ -1296,6 +1328,193 @@
       "note": "按正式名单调仓",
       "kind": "etf",
       "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "159825",
+      "name": "农业ETF",
+      "side": "sell",
+      "shares": 170000.0,
+      "open": 0.698,
+      "price": 0.697,
+      "notional": 118490.0,
+      "commission": 35.55,
+      "stamp": 0.0,
+      "slippage": 170.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "159930",
+      "name": "能源ETF",
+      "side": "sell",
+      "shares": 70800.0,
+      "open": 1.661,
+      "price": 1.659,
+      "notional": 117457.2,
+      "commission": 35.24,
+      "stamp": 0.0,
+      "slippage": 141.6,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "159996",
+      "name": "家电ETF",
+      "side": "sell",
+      "shares": 3500,
+      "open": 1.386,
+      "price": 1.385,
+      "notional": 4847.5,
+      "commission": 1.45,
+      "stamp": 0.0,
+      "slippage": 3.5,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "510880",
+      "name": "红利ETF",
+      "side": "sell",
+      "shares": 35100.0,
+      "open": 3.38,
+      "price": 3.377,
+      "notional": 118532.7,
+      "commission": 35.56,
+      "stamp": 0.0,
+      "slippage": 105.3,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512070",
+      "name": "证券保险ETF",
+      "side": "sell",
+      "shares": 2600,
+      "open": 0.766,
+      "price": 0.765,
+      "notional": 1989.0,
+      "commission": 0.6,
+      "stamp": 0.0,
+      "slippage": 2.6,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512690",
+      "name": "酒ETF",
+      "side": "sell",
+      "shares": 3400,
+      "open": 0.434,
+      "price": 0.434,
+      "notional": 1475.6,
+      "commission": 0.44,
+      "stamp": 0.0,
+      "slippage": 0.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "159928",
+      "name": "消费ETF",
+      "side": "buy",
+      "shares": 1700,
+      "open": 0.691,
+      "price": 0.692,
+      "notional": 1176.4,
+      "commission": 0.35,
+      "stamp": 0.0,
+      "slippage": 1.7,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512010",
+      "name": "医药ETF",
+      "side": "buy",
+      "shares": 309700,
+      "open": 0.387,
+      "price": 0.387,
+      "notional": 119853.9,
+      "commission": 35.96,
+      "stamp": 0.0,
+      "slippage": 0.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512480",
+      "name": "半导体ETF",
+      "side": "buy",
+      "shares": 147400,
+      "open": 0.812,
+      "price": 0.813,
+      "notional": 119836.2,
+      "commission": 35.95,
+      "stamp": 0.0,
+      "slippage": 147.4,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512800",
+      "name": "银行ETF",
+      "side": "buy",
+      "shares": 2600,
+      "open": 0.902,
+      "price": 0.903,
+      "notional": 2347.8,
+      "commission": 0.7,
+      "stamp": 0.0,
+      "slippage": 2.6,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "sleeve": "feng",
+      "code": "512880",
+      "name": "证券ETF",
+      "side": "buy",
+      "shares": 119700,
+      "open": 1.0,
+      "price": 1.001,
+      "notional": 119819.7,
+      "commission": 35.95,
+      "stamp": 0.0,
+      "slippage": 119.7,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
     }
   ],
   "links": [
@@ -1337,7 +1556,7 @@
   },
   "ledger": {
     "schema": "ledger-v1",
-    "asof": "2026-11-27",
+    "asof": "2026-11-30",
     "note": "账本来自本次模拟的成交、信号和持仓，不是子组合旧纸面账户，也不是券商交割。",
     "filled": [
       {
@@ -1852,153 +2071,218 @@
         "fx": 1.0,
         "status": "filled",
         "fee_total": 194.82
-      }
-    ],
-    "pending": [
+      },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "159825",
         "name": "农业ETF",
         "side": "sell",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 0,
-        "current_shares": 170000.0,
-        "kind": "etf"
+        "shares": 170000.0,
+        "open": 0.698,
+        "price": 0.697,
+        "notional": 118490.0,
+        "commission": 35.55,
+        "stamp": 0.0,
+        "slippage": 170.0,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 205.55
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "159928",
-        "name": "消费ETF",
-        "side": "adjust",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 171500.0,
-        "kind": "etf"
-      },
-      {
-        "status": "signal",
-        "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "159930",
         "name": "能源ETF",
         "side": "sell",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 0,
-        "current_shares": 70800.0,
-        "kind": "etf"
+        "shares": 70800.0,
+        "open": 1.661,
+        "price": 1.659,
+        "notional": 117457.2,
+        "commission": 35.24,
+        "stamp": 0.0,
+        "slippage": 141.6,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 176.84
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "159996",
         "name": "家电ETF",
-        "side": "adjust",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 89900.0,
-        "kind": "etf"
+        "side": "sell",
+        "shares": 3500,
+        "open": 1.386,
+        "price": 1.385,
+        "notional": 4847.5,
+        "commission": 1.45,
+        "stamp": 0.0,
+        "slippage": 3.5,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 4.95
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "510880",
         "name": "红利ETF",
         "side": "sell",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 0,
-        "current_shares": 35100.0,
-        "kind": "etf"
+        "shares": 35100.0,
+        "open": 3.38,
+        "price": 3.377,
+        "notional": 118532.7,
+        "commission": 35.56,
+        "stamp": 0.0,
+        "slippage": 105.3,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 140.86
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
+        "code": "512070",
+        "name": "证券保险ETF",
+        "side": "sell",
+        "shares": 2600,
+        "open": 0.766,
+        "price": 0.765,
+        "notional": 1989.0,
+        "commission": 0.6,
+        "stamp": 0.0,
+        "slippage": 2.6,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 3.2
+      },
+      {
+        "date": "2026-11-30",
+        "sleeve": "feng",
+        "code": "512690",
+        "name": "酒ETF",
+        "side": "sell",
+        "shares": 3400,
+        "open": 0.434,
+        "price": 0.434,
+        "notional": 1475.6,
+        "commission": 0.44,
+        "stamp": 0.0,
+        "slippage": 0.0,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 0.44
+      },
+      {
+        "date": "2026-11-30",
+        "sleeve": "feng",
+        "code": "159928",
+        "name": "消费ETF",
+        "side": "buy",
+        "shares": 1700,
+        "open": 0.691,
+        "price": 0.692,
+        "notional": 1176.4,
+        "commission": 0.35,
+        "stamp": 0.0,
+        "slippage": 1.7,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 2.05
+      },
+      {
+        "date": "2026-11-30",
+        "sleeve": "feng",
         "code": "512010",
         "name": "医药ETF",
         "side": "buy",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 0.0,
-        "kind": "etf"
+        "shares": 309700,
+        "open": 0.387,
+        "price": 0.387,
+        "notional": 119853.9,
+        "commission": 35.96,
+        "stamp": 0.0,
+        "slippage": 0.0,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 35.96
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "512070",
-        "name": "证券保险ETF",
-        "side": "adjust",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 158800.0,
-        "kind": "etf"
-      },
-      {
-        "status": "signal",
-        "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "512480",
         "name": "半导体ETF",
         "side": "buy",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 0.0,
-        "kind": "etf"
+        "shares": 147400,
+        "open": 0.812,
+        "price": 0.813,
+        "notional": 119836.2,
+        "commission": 35.95,
+        "stamp": 0.0,
+        "slippage": 147.4,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 183.35
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "512690",
-        "name": "酒ETF",
-        "side": "adjust",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 279600.0,
-        "kind": "etf"
-      },
-      {
-        "status": "signal",
-        "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "512800",
         "name": "银行ETF",
-        "side": "adjust",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 130100.0,
-        "kind": "etf"
+        "side": "buy",
+        "shares": 2600,
+        "open": 0.902,
+        "price": 0.903,
+        "notional": 2347.8,
+        "commission": 0.7,
+        "stamp": 0.0,
+        "slippage": 2.6,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 3.3
       },
       {
-        "status": "signal",
+        "date": "2026-11-30",
         "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "512880",
         "name": "证券ETF",
         "side": "buy",
-        "since": "2026-11-27",
-        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
-        "target_weight": 12.5,
-        "current_shares": 0.0,
-        "kind": "etf"
+        "shares": 119700,
+        "open": 1.0,
+        "price": 1.001,
+        "notional": 119819.7,
+        "commission": 35.95,
+        "stamp": 0.0,
+        "slippage": 119.7,
+        "note": "按正式名单调仓",
+        "kind": "etf",
+        "fx": 1.0,
+        "status": "filled",
+        "fee_total": 155.65
       }
     ],
+    "pending": [],
     "locks": [
       {
         "sleeve": "shan",
@@ -2098,57 +2382,25 @@
       {
         "sleeve": "feng",
         "sleeve_name": "风部",
-        "code": "159825",
-        "name": "农业ETF",
-        "kind": "etf",
-        "shares": 170000.0,
-        "locked_shares": 0.0,
-        "sellable_shares": 170000.0,
-        "status": "可卖",
-        "lots": [
-          {
-            "buy_date": "2026-11-17",
-            "shares": 170000,
-            "locked": false,
-            "sellable_on": "2026-11-18"
-          }
-        ]
-      },
-      {
-        "sleeve": "feng",
-        "sleeve_name": "风部",
         "code": "159928",
         "name": "消费ETF",
         "kind": "etf",
-        "shares": 171500.0,
-        "locked_shares": 0.0,
+        "shares": 173200.0,
+        "locked_shares": 1700.0,
         "sellable_shares": 171500.0,
-        "status": "可卖",
+        "status": "部分锁定",
         "lots": [
           {
             "buy_date": "2026-11-17",
             "shares": 171500,
             "locked": false,
             "sellable_on": "2026-11-18"
-          }
-        ]
-      },
-      {
-        "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "159930",
-        "name": "能源ETF",
-        "kind": "etf",
-        "shares": 70800.0,
-        "locked_shares": 0.0,
-        "sellable_shares": 70800.0,
-        "status": "可卖",
-        "lots": [
+          },
           {
-            "buy_date": "2026-11-23",
-            "shares": 70800,
-            "locked": false,
-            "sellable_on": "2026-11-24"
+            "buy_date": "2026-11-30",
+            "shares": 1700,
+            "locked": true,
+            "sellable_on": null
           }
         ]
       },
@@ -2158,14 +2410,14 @@
         "code": "159996",
         "name": "家电ETF",
         "kind": "etf",
-        "shares": 89900.0,
+        "shares": 86400.0,
         "locked_shares": 0.0,
-        "sellable_shares": 89900.0,
+        "sellable_shares": 86400.0,
         "status": "可卖",
         "lots": [
           {
             "buy_date": "2026-11-17",
-            "shares": 89900,
+            "shares": 86400,
             "locked": false,
             "sellable_on": "2026-11-18"
           }
@@ -2174,19 +2426,19 @@
       {
         "sleeve": "feng",
         "sleeve_name": "风部",
-        "code": "510880",
-        "name": "红利ETF",
+        "code": "512010",
+        "name": "医药ETF",
         "kind": "etf",
-        "shares": 35100.0,
-        "locked_shares": 0.0,
-        "sellable_shares": 35100.0,
-        "status": "可卖",
+        "shares": 309700.0,
+        "locked_shares": 309700.0,
+        "sellable_shares": 0.0,
+        "status": "T+1锁定",
         "lots": [
           {
-            "buy_date": "2026-11-23",
-            "shares": 35100,
-            "locked": false,
-            "sellable_on": "2026-11-24"
+            "buy_date": "2026-11-30",
+            "shares": 309700,
+            "locked": true,
+            "sellable_on": null
           }
         ]
       },
@@ -2196,16 +2448,35 @@
         "code": "512070",
         "name": "证券保险ETF",
         "kind": "etf",
-        "shares": 158800.0,
+        "shares": 156200.0,
         "locked_shares": 0.0,
-        "sellable_shares": 158800.0,
+        "sellable_shares": 156200.0,
         "status": "可卖",
         "lots": [
           {
             "buy_date": "2026-11-23",
-            "shares": 158800,
+            "shares": 156200,
             "locked": false,
             "sellable_on": "2026-11-24"
+          }
+        ]
+      },
+      {
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512480",
+        "name": "半导体ETF",
+        "kind": "etf",
+        "shares": 147400.0,
+        "locked_shares": 147400.0,
+        "sellable_shares": 0.0,
+        "status": "T+1锁定",
+        "lots": [
+          {
+            "buy_date": "2026-11-30",
+            "shares": 147400,
+            "locked": true,
+            "sellable_on": null
           }
         ]
       },
@@ -2215,14 +2486,14 @@
         "code": "512690",
         "name": "酒ETF",
         "kind": "etf",
-        "shares": 279600.0,
+        "shares": 276200.0,
         "locked_shares": 0.0,
-        "sellable_shares": 279600.0,
+        "sellable_shares": 276200.0,
         "status": "可卖",
         "lots": [
           {
             "buy_date": "2026-11-17",
-            "shares": 279600,
+            "shares": 276200,
             "locked": false,
             "sellable_on": "2026-11-18"
           }
@@ -2234,16 +2505,41 @@
         "code": "512800",
         "name": "银行ETF",
         "kind": "etf",
-        "shares": 130100.0,
-        "locked_shares": 0.0,
+        "shares": 132700.0,
+        "locked_shares": 2600.0,
         "sellable_shares": 130100.0,
-        "status": "可卖",
+        "status": "部分锁定",
         "lots": [
           {
             "buy_date": "2026-11-17",
             "shares": 130100,
             "locked": false,
             "sellable_on": "2026-11-18"
+          },
+          {
+            "buy_date": "2026-11-30",
+            "shares": 2600,
+            "locked": true,
+            "sellable_on": null
+          }
+        ]
+      },
+      {
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512880",
+        "name": "证券ETF",
+        "kind": "etf",
+        "shares": 119700.0,
+        "locked_shares": 119700.0,
+        "sellable_shares": 0.0,
+        "status": "T+1锁定",
+        "lots": [
+          {
+            "buy_date": "2026-11-30",
+            "shares": 119700,
+            "locked": true,
+            "sellable_on": null
           }
         ]
       },
@@ -2315,11 +2611,11 @@
         "shares": 86592.0,
         "industry": null,
         "industry_source": null,
-        "close": 4.425,
-        "price_date": "2026-11-27",
+        "close": 4.5,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 326077.33
+        "market_value": 331604.06
       },
       {
         "sleeve": "shan",
@@ -2330,11 +2626,11 @@
         "shares": 37915.0,
         "industry": null,
         "industry_source": null,
-        "close": 9.745,
-        "price_date": "2026-11-27",
+        "close": 9.63,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 314428.91
+        "market_value": 310718.35
       },
       {
         "sleeve": "shan",
@@ -2345,11 +2641,11 @@
         "shares": 1400.0,
         "industry": null,
         "industry_source": null,
-        "close": 215.89,
-        "price_date": "2026-11-27",
+        "close": 218.8,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 302246.0
+        "market_value": 306320.0
       },
       {
         "sleeve": "shan",
@@ -2360,11 +2656,11 @@
         "shares": 26600.0,
         "industry": null,
         "industry_source": null,
-        "close": 5.34,
-        "price_date": "2026-11-27",
+        "close": 5.32,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 142044.0
+        "market_value": 141512.0
       },
       {
         "sleeve": "shan",
@@ -2375,26 +2671,11 @@
         "shares": 7000.0,
         "industry": null,
         "industry_source": null,
-        "close": 47.85,
-        "price_date": "2026-11-27",
+        "close": 47.4,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 334950.0
-      },
-      {
-        "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "159825",
-        "name": "农业ETF",
-        "kind": "etf",
-        "shares": 170000.0,
-        "industry": "农业",
-        "industry_source": "board_sector",
-        "close": 0.702,
-        "price_date": "2026-11-27",
-        "price_gap": false,
-        "fx_gap": false,
-        "market_value": 119340.0
+        "market_value": 331800.0
       },
       {
         "sleeve": "feng",
@@ -2402,29 +2683,14 @@
         "code": "159928",
         "name": "消费ETF",
         "kind": "etf",
-        "shares": 171500.0,
+        "shares": 173200.0,
         "industry": "消费",
         "industry_source": "board_sector",
         "close": 0.695,
-        "price_date": "2026-11-27",
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 119192.5
-      },
-      {
-        "sleeve": "feng",
-        "sleeve_name": "风部",
-        "code": "159930",
-        "name": "能源ETF",
-        "kind": "etf",
-        "shares": 70800.0,
-        "industry": "石油/能源",
-        "industry_source": "board_sector",
-        "close": 1.673,
-        "price_date": "2026-11-27",
-        "price_gap": false,
-        "fx_gap": false,
-        "market_value": 118448.4
+        "market_value": 120374.0
       },
       {
         "sleeve": "feng",
@@ -2432,29 +2698,29 @@
         "code": "159996",
         "name": "家电ETF",
         "kind": "etf",
-        "shares": 89900.0,
+        "shares": 86400.0,
         "industry": "家电",
         "industry_source": "board_sector",
-        "close": 1.385,
-        "price_date": "2026-11-27",
+        "close": 1.42,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 124511.5
+        "market_value": 122688.0
       },
       {
         "sleeve": "feng",
         "sleeve_name": "风部",
-        "code": "510880",
-        "name": "红利ETF",
+        "code": "512010",
+        "name": "医药ETF",
         "kind": "etf",
-        "shares": 35100.0,
-        "industry": "红利",
+        "shares": 309700.0,
+        "industry": "医药",
         "industry_source": "board_sector",
-        "close": 3.395,
-        "price_date": "2026-11-27",
+        "close": 0.387,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 119164.5
+        "market_value": 119853.9
       },
       {
         "sleeve": "feng",
@@ -2462,14 +2728,29 @@
         "code": "512070",
         "name": "证券保险ETF",
         "kind": "etf",
-        "shares": 158800.0,
+        "shares": 156200.0,
         "industry": "非银",
         "industry_source": "board_sector",
-        "close": 0.769,
-        "price_date": "2026-11-27",
+        "close": 0.775,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 122117.2
+        "market_value": 121055.0
+      },
+      {
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512480",
+        "name": "半导体ETF",
+        "kind": "etf",
+        "shares": 147400.0,
+        "industry": "半导体",
+        "industry_source": "board_sector",
+        "close": 0.843,
+        "price_date": "2026-11-30",
+        "price_gap": false,
+        "fx_gap": false,
+        "market_value": 124258.2
       },
       {
         "sleeve": "feng",
@@ -2477,14 +2758,14 @@
         "code": "512690",
         "name": "酒ETF",
         "kind": "etf",
-        "shares": 279600.0,
+        "shares": 276200.0,
         "industry": "白酒",
         "industry_source": "board_sector",
-        "close": 0.437,
-        "price_date": "2026-11-27",
+        "close": 0.436,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 122185.2
+        "market_value": 120423.2
       },
       {
         "sleeve": "feng",
@@ -2492,14 +2773,29 @@
         "code": "512800",
         "name": "银行ETF",
         "kind": "etf",
-        "shares": 130100.0,
+        "shares": 132700.0,
         "industry": "银行",
         "industry_source": "board_sector",
-        "close": 0.913,
-        "price_date": "2026-11-27",
+        "close": 0.902,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 118781.3
+        "market_value": 119695.4
+      },
+      {
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512880",
+        "name": "证券ETF",
+        "kind": "etf",
+        "shares": 119700.0,
+        "industry": "证券",
+        "industry_source": "board_sector",
+        "close": 1.002,
+        "price_date": "2026-11-30",
+        "price_gap": false,
+        "fx_gap": false,
+        "market_value": 119939.4
       },
       {
         "sleeve": "lin",
@@ -2525,11 +2821,11 @@
         "shares": 208548.08,
         "industry": null,
         "industry_source": null,
-        "close": 1.2436,
-        "price_date": "2026-11-27",
+        "close": 1.2491,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 259350.39
+        "market_value": 260497.41
       },
       {
         "sleeve": "lin",
@@ -2540,18 +2836,18 @@
         "shares": 83627.85,
         "industry": null,
         "industry_source": null,
-        "close": 2.0334,
-        "price_date": "2026-11-27",
+        "close": 2.0899,
+        "price_date": "2026-11-30",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 170048.87
+        "market_value": 174773.84
       }
     ],
     "fees": {
-      "commission": 1166.86,
+      "commission": 1384.61,
       "stamp": 0.0,
-      "slippage": 3877.93,
-      "total": 5044.79
+      "slippage": 4572.33,
+      "total": 5956.94
     },
     "empty_sleeves": [
       {
@@ -2570,12 +2866,12 @@
   "risk": {
     "schema": "risk-v1",
     "display_only": true,
-    "asof": "2026-11-27",
+    "asof": "2026-11-30",
     "note": "超线只展示，不改规则，不自动调仓。不模拟融资。",
     "band_note": "区间按战略权重和允许带宽计算。本仪表不因此下单；既有收盘越界再平衡仍只按原规则执行。",
     "drawdown": {
-      "current_signed": -0.023772261999999933,
-      "magnitude": 0.023772261999999933,
+      "current_signed": -0.02080339200000003,
+      "magnitude": 0.02080339200000003,
       "enabled": true,
       "levels": [
         {
@@ -2583,7 +2879,7 @@
           "action": "warn",
           "note": "仅预警，不调仓",
           "targets": null,
-          "distance": 0.07622773800000007,
+          "distance": 0.07919660799999997,
           "reached": false
         },
         {
@@ -2594,7 +2890,7 @@
             "fire": 0.15,
             "feng": 0.15
           },
-          "distance": 0.12622773800000006,
+          "distance": 0.12919660799999996,
           "reached": false
         },
         {
@@ -2605,7 +2901,7 @@
             "fire": 0.05,
             "feng": 0.1
           },
-          "distance": 0.17622773800000008,
+          "distance": 0.17919660799999998,
           "reached": false
         }
       ],
@@ -2632,12 +2928,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.29163715485412683,
+        "weight": 0.291203945837198,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.041637154854126834,
-        "distance_to_high": 0.05836284514587314,
+        "distance_to_low": 0.041203945837198,
+        "distance_to_high": 0.05879605416280198,
         "id": "shan",
         "name": "五绝归山",
         "board": "山部",
@@ -2648,12 +2944,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.3073053431309078,
+        "weight": 0.3063736103138135,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.05730534313090779,
-        "distance_to_high": 0.042694656869092185,
+        "distance_to_low": 0.056373610313813494,
+        "distance_to_high": 0.043626389686186484,
         "id": "fire",
         "name": "四王盗火",
         "board": "火部",
@@ -2664,12 +2960,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.19757526496343006,
+        "weight": 0.19781094258038934,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.047575264963430036,
-        "distance_to_high": 0.05242473503656994,
+        "distance_to_low": 0.047810942580389315,
+        "distance_to_high": 0.05218905741961066,
         "id": "feng",
         "name": "八友御风",
         "board": "风部",
@@ -2680,12 +2976,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.20348223705153518,
+        "weight": 0.20461150126859914,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.05348223705153515,
-        "distance_to_high": 0.046517762948464825,
+        "distance_to_low": 0.05461150126859912,
+        "distance_to_high": 0.045388498731400856,
         "id": "lin",
         "name": "六仙出林",
         "board": "林部",
@@ -2707,16 +3003,32 @@
       "near_at": 0.24,
       "rows": [
         {
-          "industry": "农业",
-          "market_value": 119340.0,
-          "weight_of_total": 0.024449213099495024,
+          "industry": "医药",
+          "market_value": 119853.9,
+          "weight_of_total": 0.024480048035460514,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
             {
               "sleeve": "feng",
-              "code": "159825",
-              "name": "农业ETF",
+              "code": "512010",
+              "name": "医药ETF",
+              "source": "board_sector"
+            }
+          ],
+          "action": "仅报告，不强制调仓"
+        },
+        {
+          "industry": "半导体",
+          "market_value": 124258.2,
+          "weight_of_total": 0.025379622230063934,
+          "limit": 0.3,
+          "status": "未接近",
+          "positions": [
+            {
+              "sleeve": "feng",
+              "code": "512480",
+              "name": "半导体ETF",
               "source": "board_sector"
             }
           ],
@@ -2724,8 +3036,8 @@
         },
         {
           "industry": "家电",
-          "market_value": 124511.5,
-          "weight_of_total": 0.02550869948749602,
+          "market_value": 122688.0,
+          "weight_of_total": 0.025058910334787434,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -2740,8 +3052,8 @@
         },
         {
           "industry": "消费",
-          "market_value": 119192.5,
-          "weight_of_total": 0.02441899474075382,
+          "market_value": 120374.0,
+          "weight_of_total": 0.024586277978609992,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -2756,8 +3068,8 @@
         },
         {
           "industry": "白酒",
-          "market_value": 122185.2,
-          "weight_of_total": 0.02503210987434573,
+          "market_value": 120423.2,
+          "weight_of_total": 0.024596327033028283,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -2771,32 +3083,16 @@
           "action": "仅报告，不强制调仓"
         },
         {
-          "industry": "石油/能源",
-          "market_value": 118448.4,
-          "weight_of_total": 0.024266550803538012,
+          "industry": "证券",
+          "market_value": 119939.4,
+          "weight_of_total": 0.0244975113312484,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
             {
               "sleeve": "feng",
-              "code": "159930",
-              "name": "能源ETF",
-              "source": "board_sector"
-            }
-          ],
-          "action": "仅报告，不强制调仓"
-        },
-        {
-          "industry": "红利",
-          "market_value": 119164.5,
-          "weight_of_total": 0.02441325837434871,
-          "limit": 0.3,
-          "status": "未接近",
-          "positions": [
-            {
-              "sleeve": "feng",
-              "code": "510880",
-              "name": "红利ETF",
+              "code": "512880",
+              "name": "证券ETF",
               "source": "board_sector"
             }
           ],
@@ -2804,8 +3100,8 @@
         },
         {
           "industry": "银行",
-          "market_value": 118781.3,
-          "weight_of_total": 0.0243347521026902,
+          "market_value": 119695.4,
+          "weight_of_total": 0.02444767455730402,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -2820,8 +3116,8 @@
         },
         {
           "industry": "非银",
-          "market_value": 122117.2,
-          "weight_of_total": 0.025018178698790465,
+          "market_value": 121055.0,
+          "weight_of_total": 0.02472537159769246,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -2842,7 +3138,7 @@
           "code": "03998",
           "name": "波司登",
           "kind": "hk_stock",
-          "market_value": 326077.33,
+          "market_value": 331604.06,
           "reason": "行业分类缺失"
         },
         {
@@ -2851,7 +3147,7 @@
           "code": "06862",
           "name": "海底捞",
           "kind": "hk_stock",
-          "market_value": 314428.91,
+          "market_value": 310718.35,
           "reason": "行业分类缺失"
         },
         {
@@ -2860,7 +3156,7 @@
           "code": "300750",
           "name": "宁德时代",
           "kind": "ashare_stock",
-          "market_value": 302246.0,
+          "market_value": 306320.0,
           "reason": "行业分类缺失"
         },
         {
@@ -2869,7 +3165,7 @@
           "code": "601528",
           "name": "瑞丰银行",
           "kind": "ashare_stock",
-          "market_value": 142044.0,
+          "market_value": 141512.0,
           "reason": "行业分类缺失"
         },
         {
@@ -2878,7 +3174,7 @@
           "code": "603605",
           "name": "珀莱雅",
           "kind": "ashare_stock",
-          "market_value": 334950.0,
+          "market_value": 331800.0,
           "reason": "行业分类缺失"
         },
         {
@@ -2896,7 +3192,7 @@
           "code": "160613",
           "name": "鹏华盛世创新混合(LOF)A",
           "kind": "fund",
-          "market_value": 259350.39,
+          "market_value": 260497.41,
           "reason": "行业分类缺失"
         },
         {
@@ -2905,7 +3201,7 @@
           "code": "202019",
           "name": "南方策略优化混合",
           "kind": "fund",
-          "market_value": 170048.87,
+          "market_value": 174773.84,
           "reason": "行业分类缺失"
         }
       ],
@@ -2914,8 +3210,8 @@
       "action": "仅报告，不强制调仓"
     },
     "freshness": {
-      "asof": "2026-11-27",
-      "updated_at": "2026-11-28 03:16",
+      "asof": "2026-11-30",
+      "updated_at": "2026-12-01 07:00",
       "lagging": [
         {
           "sleeve": "lin",
@@ -2953,7 +3249,7 @@
   ],
   "gaps": [
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "reason": "部分持仓缺当日价格，已沿用最近收盘"
     },
     {
@@ -2982,7 +3278,7 @@
   "pending_sleeve": {
     "shan": false,
     "fire": false,
-    "feng": true,
+    "feng": false,
     "lin": false
   }
 }

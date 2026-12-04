@@ -1,10 +1,67 @@
 {
   "disclaimer": "模拟盘，非投资建议。虚拟资金，不接券商，不动真钱。",
-  "updated_at": "2026-12-03 20:11",
-  "asof": "2026-12-03",
+  "updated_at": "2026-12-05 02:34",
+  "asof": "2026-12-04",
   "started": true,
-  "has_changes": false,
-  "kinds": [],
-  "logs": [],
+  "has_changes": true,
+  "kinds": [
+    "子组合调仓"
+  ],
+  "logs": [
+    {
+      "date": "2026-12-04",
+      "type": "sleeve_trade",
+      "sleeve": "feng",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "芯片ETF(67.5) 替换 证券ETF(35.4)",
+        "计算机ETF(59.3) 替换 证券保险ETF(46.1)"
+      ],
+      "holdings": [
+        {
+          "code": "512690",
+          "name": "酒ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512800",
+          "name": "银行ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159928",
+          "name": "消费ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159996",
+          "name": "家电ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512010",
+          "name": "医药ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512480",
+          "name": "半导体ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159995",
+          "name": "芯片ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512720",
+          "name": "计算机ETF",
+          "weight": 12.5
+        }
+      ],
+      "excluded": []
+    }
+  ],
   "trades": []
 }

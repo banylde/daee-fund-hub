@@ -1,10 +1,52 @@
 {
   "disclaimer": "模拟盘，非投资建议。虚拟资金，不接券商，不动真钱。",
-  "updated_at": "2026-12-10 08:29",
-  "asof": "2026-12-09",
+  "updated_at": "2026-12-11 10:58",
+  "asof": "2026-12-11",
   "started": true,
-  "has_changes": false,
-  "kinds": [],
-  "logs": [],
+  "has_changes": true,
+  "kinds": [
+    "子组合调仓"
+  ],
+  "logs": [
+    {
+      "date": "2026-12-11",
+      "type": "sleeve_trade",
+      "sleeve": "shan",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "保利物业 触发硬规则(20日均成交额0.17亿港元<门槛)→移出",
+        "宁德时代 补入空位"
+      ],
+      "holdings": [
+        {
+          "code": "06862",
+          "name": "海底捞",
+          "weight": 22.5
+        },
+        {
+          "code": "603605",
+          "name": "珀莱雅",
+          "weight": 22.5
+        },
+        {
+          "code": "03998",
+          "name": "波司登",
+          "weight": 22.5
+        },
+        {
+          "code": "300750",
+          "name": "宁德时代",
+          "weight": 22.5
+        },
+        {
+          "code": "601528",
+          "name": "瑞丰银行",
+          "weight": 10.0
+        }
+      ],
+      "excluded": []
+    }
+  ],
   "trades": []
 }

@@ -1,6 +1,6 @@
 {
   "disclaimer": "模拟盘，非投资建议。虚拟资金，不接券商，不动真钱。",
-  "updated_at": "2026-12-11 10:58",
+  "updated_at": "2026-12-12 10:59",
   "asof": "2026-12-11",
   "started": true,
   "has_changes": true,
@@ -15,7 +15,7 @@
       "status": "signal",
       "reason": "正式名单",
       "changes": [
-        "保利物业 触发硬规则(20日均成交额0.17亿港元<门槛)→移出",
+        "保利物业 触发硬规则(20日均成交额0.18亿港元<门槛)→移出",
         "宁德时代 补入空位"
       ],
       "holdings": [
@@ -43,6 +43,61 @@
           "code": "601528",
           "name": "瑞丰银行",
           "weight": 10.0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "date": "2026-12-11",
+      "type": "sleeve_trade",
+      "sleeve": "feng",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "红利ETF(79.6) 替换 计算机ETF(46.1)",
+        "医疗ETF(76.8) 替换 芯片ETF(48.6)",
+        "机器人ETF(76.1) 替换 半导体ETF(56.1)"
+      ],
+      "holdings": [
+        {
+          "code": "512690",
+          "name": "酒ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159928",
+          "name": "消费ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159996",
+          "name": "家电ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512010",
+          "name": "医药ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "510880",
+          "name": "红利ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512170",
+          "name": "医疗ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "562500",
+          "name": "机器人ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512800",
+          "name": "银行ETF",
+          "weight": 12.5
         }
       ],
       "excluded": []

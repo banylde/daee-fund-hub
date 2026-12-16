@@ -4,15 +4,15 @@
   "started": true,
   "reason": null,
   "start_date": "2026-11-16",
-  "asof": "2026-12-15",
-  "updated_at": "2026-12-15 15:14",
+  "asof": "2026-12-16",
+  "updated_at": "2026-12-16 12:37",
   "timezone": "Asia/Shanghai",
   "currency": "CNY",
   "initial_cash": 5000000,
-  "nav": 0.9957258259999999,
-  "equity": 4978629.13,
+  "nav": 0.991864264,
+  "equity": 4959321.32,
   "hub_cash": 0.0,
-  "drawdown": -0.004274174000000075,
+  "drawdown": -0.008135735999999949,
   "max_drawdown": -0.03424105600000005,
   "peak_nav": 1.0,
   "weights": [
@@ -25,11 +25,11 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.29983106213014904,
-      "equity": 1492747.66,
-      "nav": 0.9951651066666666,
+      "weight": 0.29733945934360223,
+      "equity": 1474601.92,
+      "nav": 0.9830679466666666,
       "cash": 4360.3,
-      "contribution": -0.0014504680000000168,
+      "contribution": -0.005079616000000015,
       "official": {
         "asof": "2026-12-11",
         "holdings": [
@@ -91,16 +91,17 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.3012877562944722,
+      "weight": 0.3024607407370007,
       "equity": 1500000.0,
       "nav": 1.0,
       "cash": 1500000.0,
       "contribution": 0.0,
       "official": {
-        "asof": "2026-12-14",
+        "asof": "2026-12-15",
         "holdings": [],
         "changes": [
           "没有题材同时通过催化、梯队、容量、天数",
+          "情绪退潮，新开仓压到半仓以下（最多1只、7.5%）",
           "四王留空，不凑数"
         ]
       }
@@ -114,11 +115,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.19631240337036313,
-      "equity": 977366.65,
-      "nav": 0.97736665,
+      "weight": 0.19674461222448072,
+      "equity": 975719.75,
+      "nav": 0.97571975,
       "cash": 707.65,
-      "contribution": -0.004526669999999996,
+      "contribution": -0.00485605,
       "official": {
         "asof": "2026-12-11",
         "holdings": [
@@ -211,11 +212,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.20256877820501565,
-      "equity": 1008514.82,
-      "nav": 1.00851482,
+      "weight": 0.20345518769491627,
+      "equity": 1008999.65,
+      "nav": 1.00899965,
       "cash": 326798.14,
-      "contribution": 0.0017029639999999898,
+      "contribution": 0.0017999300000000047,
       "official": {
         "asof": "2026-11-16",
         "holdings": [
@@ -279,10 +280,10 @@
     }
   ],
   "contribution": {
-    "shan": -0.0014504680000000168,
+    "shan": -0.005079616000000015,
     "fire": 0.0,
-    "feng": -0.004526669999999996,
-    "lin": 0.0017029639999999898
+    "feng": -0.00485605,
+    "lin": 0.0017999300000000047
   },
   "curves": [
     {
@@ -887,63 +888,93 @@
     },
     {
       "date": "2026-12-14",
-      "nav": 0.996352924,
-      "drawdown": -0.003647076000000027,
-      "equity": 4981764.62,
+      "nav": 0.99638951,
+      "drawdown": -0.0036104900000000217,
+      "equity": 4981947.55,
       "hub_cash": 0.0,
       "sleeves": {
         "shan": {
           "nav": 0.9966806333333333,
-          "weight": 0.30009867266671464,
+          "weight": 0.3000876534719841,
           "equity": 1495020.95
         },
         "fire": {
           "nav": 1.0,
-          "weight": 0.3010981277553816,
+          "weight": 0.3010870718620874,
           "equity": 1500000.0
         },
         "feng": {
           "nav": 0.9782288499999999,
-          "weight": 0.19636191683419998,
+          "weight": 0.19635470670501137,
           "equity": 978228.85
         },
         "lin": {
-          "nav": 1.00851482,
-          "weight": 0.20244128274370377,
-          "equity": 1008514.82
+          "nav": 1.00869775,
+          "weight": 0.20247056796091722,
+          "equity": 1008697.75
         }
       },
       "hs300tr": 1.0046359113523293
     },
     {
       "date": "2026-12-15",
-      "nav": 0.9957258259999999,
-      "drawdown": -0.004274174000000075,
-      "equity": 4978629.13,
+      "nav": 0.99569135,
+      "drawdown": -0.004308650000000025,
+      "equity": 4978456.75,
       "hub_cash": 0.0,
       "sleeves": {
         "shan": {
-          "nav": 0.9951651066666666,
-          "weight": 0.29983106213014904,
-          "equity": 1492747.66
+          "nav": 0.9969669666666666,
+          "weight": 0.30038434099081,
+          "equity": 1495450.45
         },
         "fire": {
           "nav": 1.0,
-          "weight": 0.3012877562944722,
+          "weight": 0.30129818843962036,
           "equity": 1500000.0
         },
         "feng": {
-          "nav": 0.97736665,
-          "weight": 0.19631240337036313,
-          "equity": 977366.65
+          "nav": 0.97400665,
+          "weight": 0.19564429278209558,
+          "equity": 974006.65
         },
         "lin": {
-          "nav": 1.00851482,
-          "weight": 0.20256877820501565,
-          "equity": 1008514.82
+          "nav": 1.00899965,
+          "weight": 0.202673177787474,
+          "equity": 1008999.65
         }
       },
       "hs300tr": 1.0028971305090708
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 0.991864264,
+      "drawdown": -0.008135735999999949,
+      "equity": 4959321.32,
+      "hub_cash": 0.0,
+      "sleeves": {
+        "shan": {
+          "nav": 0.9830679466666666,
+          "weight": 0.29733945934360223,
+          "equity": 1474601.92
+        },
+        "fire": {
+          "nav": 1.0,
+          "weight": 0.3024607407370007,
+          "equity": 1500000.0
+        },
+        "feng": {
+          "nav": 0.97571975,
+          "weight": 0.19674461222448072,
+          "equity": 975719.75
+        },
+        "lin": {
+          "nav": 1.00899965,
+          "weight": 0.20345518769491627,
+          "equity": 1008999.65
+        }
+      },
+      "hs300tr": 1.0059977888336098
     }
   ],
   "benchmarks": {
@@ -2055,7 +2086,7 @@
   },
   "ledger": {
     "schema": "ledger-v1",
-    "asof": "2026-12-15",
+    "asof": "2026-12-16",
     "note": "账本来自本次模拟的成交、信号和持仓，不是子组合旧纸面账户，也不是券商交割。",
     "filled": [
       {
@@ -3647,11 +3678,11 @@
         "shares": 82781.0,
         "industry": null,
         "industry_source": null,
-        "close": 4.8,
-        "price_date": "2026-12-15",
+        "close": 4.715,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 338978.26
+        "market_value": 332975.52
       },
       {
         "sleeve": "shan",
@@ -3662,11 +3693,11 @@
         "shares": 14390.0,
         "industry": null,
         "industry_source": null,
-        "close": 26.78,
-        "price_date": "2026-12-15",
+        "close": 26.48,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 328754.2
+        "market_value": 325071.37
       },
       {
         "sleeve": "shan",
@@ -3677,11 +3708,11 @@
         "shares": 38764.0,
         "industry": null,
         "industry_source": null,
-        "close": 10.19,
-        "price_date": "2026-12-15",
+        "close": 10.13,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 336978.9
+        "market_value": 334994.73
       },
       {
         "sleeve": "shan",
@@ -3692,11 +3723,11 @@
         "shares": 26000.0,
         "industry": null,
         "industry_source": null,
-        "close": 5.54,
-        "price_date": "2026-12-15",
+        "close": 5.56,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 144040.0
+        "market_value": 144560.0
       },
       {
         "sleeve": "shan",
@@ -3707,11 +3738,11 @@
         "shares": 6600.0,
         "industry": null,
         "industry_source": null,
-        "close": 51.46,
-        "price_date": "2026-12-15",
+        "close": 50.4,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 339636.0
+        "market_value": 332640.0
       },
       {
         "sleeve": "feng",
@@ -3722,11 +3753,11 @@
         "shares": 163400.0,
         "industry": "消费",
         "industry_source": "board_sector",
-        "close": 0.74,
-        "price_date": "2026-12-15",
+        "close": 0.73,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120916.0
+        "market_value": 119282.0
       },
       {
         "sleeve": "feng",
@@ -3737,11 +3768,11 @@
         "shares": 84800.0,
         "industry": "家电",
         "industry_source": "board_sector",
-        "close": 1.441,
-        "price_date": "2026-12-15",
+        "close": 1.429,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 122196.8
+        "market_value": 121179.2
       },
       {
         "sleeve": "feng",
@@ -3752,11 +3783,11 @@
         "shares": 35800.0,
         "industry": "红利",
         "industry_source": "board_sector",
-        "close": 3.45,
-        "price_date": "2026-12-15",
+        "close": 3.46,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 123510.0
+        "market_value": 123868.0
       },
       {
         "sleeve": "feng",
@@ -3768,7 +3799,7 @@
         "industry": "医药",
         "industry_source": "board_sector",
         "close": 0.39,
-        "price_date": "2026-12-15",
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
         "market_value": 122694.0
@@ -3783,7 +3814,7 @@
         "industry": "医疗",
         "industry_source": "board_sector",
         "close": 0.34,
-        "price_date": "2026-12-15",
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
         "market_value": 122400.0
@@ -3797,11 +3828,11 @@
         "shares": 254800.0,
         "industry": "白酒",
         "industry_source": "board_sector",
-        "close": 0.48,
-        "price_date": "2026-12-15",
+        "close": 0.47,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 122304.0
+        "market_value": 119756.0
       },
       {
         "sleeve": "feng",
@@ -3813,7 +3844,7 @@
         "industry": "银行",
         "industry_source": "board_sector",
         "close": 0.89,
-        "price_date": "2026-12-15",
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
         "market_value": 120684.0
@@ -3827,11 +3858,11 @@
         "shares": 138900.0,
         "industry": "机器人",
         "industry_source": "board_sector",
-        "close": 0.878,
-        "price_date": "2026-12-15",
+        "close": 0.901,
+        "price_date": "2026-12-16",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 121954.2
+        "market_value": 125148.9
       },
       {
         "sleeve": "lin",
@@ -3902,12 +3933,12 @@
   "risk": {
     "schema": "risk-v1",
     "display_only": true,
-    "asof": "2026-12-15",
+    "asof": "2026-12-16",
     "note": "超线只展示，不改规则，不自动调仓。不模拟融资。",
     "band_note": "区间按战略权重和允许带宽计算。本仪表不因此下单；既有收盘越界再平衡仍只按原规则执行。",
     "drawdown": {
-      "current_signed": -0.004274174000000075,
-      "magnitude": 0.004274174000000075,
+      "current_signed": -0.008135735999999949,
+      "magnitude": 0.008135735999999949,
       "enabled": true,
       "levels": [
         {
@@ -3915,7 +3946,7 @@
           "action": "warn",
           "note": "仅预警，不调仓",
           "targets": null,
-          "distance": 0.09572582599999993,
+          "distance": 0.09186426400000006,
           "reached": false
         },
         {
@@ -3926,7 +3957,7 @@
             "fire": 0.15,
             "feng": 0.15
           },
-          "distance": 0.14572582599999992,
+          "distance": 0.14186426400000005,
           "reached": false
         },
         {
@@ -3937,7 +3968,7 @@
             "fire": 0.05,
             "feng": 0.1
           },
-          "distance": 0.19572582599999994,
+          "distance": 0.19186426400000006,
           "reached": false
         }
       ],
@@ -3964,12 +3995,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.29983106213014904,
+        "weight": 0.29733945934360223,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.04983106213014904,
-        "distance_to_high": 0.05016893786985094,
+        "distance_to_low": 0.04733945934360223,
+        "distance_to_high": 0.05266054065639775,
         "id": "shan",
         "name": "五绝归山",
         "board": "山部",
@@ -3980,12 +4011,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.3012877562944722,
+        "weight": 0.3024607407370007,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.05128775629447219,
-        "distance_to_high": 0.04871224370552779,
+        "distance_to_low": 0.05246074073700069,
+        "distance_to_high": 0.04753925926299929,
         "id": "fire",
         "name": "四王盗火",
         "board": "火部",
@@ -3996,12 +4027,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.19631240337036313,
+        "weight": 0.19674461222448072,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.0463124033703631,
-        "distance_to_high": 0.053687596629636875,
+        "distance_to_low": 0.0467446122244807,
+        "distance_to_high": 0.053255387775519275,
         "id": "feng",
         "name": "八友御风",
         "board": "风部",
@@ -4012,12 +4043,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.20256877820501565,
+        "weight": 0.20345518769491627,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.052568778205015626,
-        "distance_to_high": 0.04743122179498435,
+        "distance_to_low": 0.05345518769491625,
+        "distance_to_high": 0.04654481230508373,
         "id": "lin",
         "name": "六仙出林",
         "board": "林部",
@@ -4041,7 +4072,7 @@
         {
           "industry": "医疗",
           "market_value": 122400.0,
-          "weight_of_total": 0.024585080913628928,
+          "weight_of_total": 0.024680796444139255,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4057,7 +4088,7 @@
         {
           "industry": "医药",
           "market_value": 122694.0,
-          "weight_of_total": 0.024644133313862646,
+          "weight_of_total": 0.024740078749323706,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4072,8 +4103,8 @@
         },
         {
           "industry": "家电",
-          "market_value": 122196.8,
-          "weight_of_total": 0.02454426646557624,
+          "market_value": 121179.2,
+          "weight_of_total": 0.0244346337292781,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4088,8 +4119,8 @@
         },
         {
           "industry": "机器人",
-          "market_value": 121954.2,
-          "weight_of_total": 0.024495538192458213,
+          "market_value": 125148.9,
+          "weight_of_total": 0.02523508599761388,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4104,8 +4135,8 @@
         },
         {
           "industry": "消费",
-          "market_value": 120916.0,
-          "weight_of_total": 0.0242870068934016,
+          "market_value": 119282.0,
+          "weight_of_total": 0.024052081384393943,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4120,8 +4151,8 @@
         },
         {
           "industry": "白酒",
-          "market_value": 122304.0,
-          "weight_of_total": 0.024565798497226083,
+          "market_value": 119756.0,
+          "weight_of_total": 0.024147658978466834,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4136,8 +4167,8 @@
         },
         {
           "industry": "红利",
-          "market_value": 123510.0,
-          "weight_of_total": 0.02480803385328684,
+          "market_value": 123868.0,
+          "weight_of_total": 0.024976804689073866,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4153,7 +4184,7 @@
         {
           "industry": "银行",
           "market_value": 120684.0,
-          "weight_of_total": 0.024240407720428053,
+          "weight_of_total": 0.024334781356736127,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4174,7 +4205,7 @@
           "code": "03998",
           "name": "波司登",
           "kind": "hk_stock",
-          "market_value": 338978.26,
+          "market_value": 332975.52,
           "reason": "行业分类缺失"
         },
         {
@@ -4183,7 +4214,7 @@
           "code": "06049",
           "name": "保利物业",
           "kind": "hk_stock",
-          "market_value": 328754.2,
+          "market_value": 325071.37,
           "reason": "行业分类缺失"
         },
         {
@@ -4192,7 +4223,7 @@
           "code": "06862",
           "name": "海底捞",
           "kind": "hk_stock",
-          "market_value": 336978.9,
+          "market_value": 334994.73,
           "reason": "行业分类缺失"
         },
         {
@@ -4201,7 +4232,7 @@
           "code": "601528",
           "name": "瑞丰银行",
           "kind": "ashare_stock",
-          "market_value": 144040.0,
+          "market_value": 144560.0,
           "reason": "行业分类缺失"
         },
         {
@@ -4210,7 +4241,7 @@
           "code": "603605",
           "name": "珀莱雅",
           "kind": "ashare_stock",
-          "market_value": 339636.0,
+          "market_value": 332640.0,
           "reason": "行业分类缺失"
         },
         {
@@ -4246,8 +4277,8 @@
       "action": "仅报告，不强制调仓"
     },
     "freshness": {
-      "asof": "2026-12-15",
-      "updated_at": "2026-12-15 15:14",
+      "asof": "2026-12-16",
+      "updated_at": "2026-12-16 12:37",
       "lagging": [
         {
           "sleeve": "lin",
@@ -4296,11 +4327,11 @@
   ],
   "gaps": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "reason": "部分持仓缺当日价格，已沿用最近收盘"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "reason": "部分持仓缺当日价格，已沿用最近收盘"
     },
     {

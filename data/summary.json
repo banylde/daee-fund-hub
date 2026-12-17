@@ -4,15 +4,15 @@
   "started": true,
   "reason": null,
   "start_date": "2026-11-16",
-  "asof": "2026-12-16",
-  "updated_at": "2026-12-17 03:44",
+  "asof": "2026-12-17",
+  "updated_at": "2026-12-18 00:11",
   "timezone": "Asia/Shanghai",
   "currency": "CNY",
   "initial_cash": 5000000,
-  "nav": 0.98954155,
-  "equity": 4947707.75,
+  "nav": 0.9826836619999999,
+  "equity": 4913418.31,
   "hub_cash": 0.0,
-  "drawdown": -0.010458450000000008,
+  "drawdown": -0.017316338000000098,
   "max_drawdown": -0.03424105600000005,
   "peak_nav": 1.0,
   "weights": [
@@ -25,11 +25,11 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.29696812630050756,
-      "equity": 1469311.5,
-      "nav": 0.979541,
+      "weight": 0.29365209289497685,
+      "equity": 1442835.57,
+      "nav": 0.96189038,
       "cash": 4360.3,
-      "contribution": -0.0061377,
+      "contribution": -0.011432885999999988,
       "official": {
         "asof": "2026-12-11",
         "holdings": [
@@ -91,17 +91,16 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.30317069556098986,
+      "weight": 0.30528644323792575,
       "equity": 1500000.0,
       "nav": 1.0,
       "cash": 1500000.0,
       "contribution": 0.0,
       "official": {
-        "asof": "2026-12-16",
+        "asof": "2026-12-17",
         "holdings": [],
         "changes": [
           "没有题材同时通过催化、梯队、容量、天数",
-          "情绪退潮，新开仓压到半仓以下（最多1只、7.5%）",
           "四王留空，不凑数"
         ]
       }
@@ -115,11 +114,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.19648865679263292,
-      "equity": 972168.45,
-      "nav": 0.97216845,
+      "weight": 0.19686448190892994,
+      "equity": 967277.55,
+      "nav": 0.96727755,
       "cash": 707.65,
-      "contribution": -0.005566310000000009,
+      "contribution": -0.0065444899999999905,
       "official": {
         "asof": "2026-12-11",
         "holdings": [
@@ -212,11 +211,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.20337252134586972,
-      "equity": 1006227.8,
-      "nav": 1.0062278,
+      "weight": 0.20419698195816754,
+      "equity": 1003305.19,
+      "nav": 1.0033051899999998,
       "cash": 326798.14,
-      "contribution": 0.0012455600000000093,
+      "contribution": 0.0006610379999999888,
       "official": {
         "asof": "2026-11-16",
         "holdings": [
@@ -280,10 +279,10 @@
     }
   ],
   "contribution": {
-    "shan": -0.0061377,
+    "shan": -0.011432885999999988,
     "fire": 0.0,
-    "feng": -0.005566310000000009,
-    "lin": 0.0012455600000000093
+    "feng": -0.0065444899999999905,
+    "lin": 0.0006610379999999888
   },
   "curves": [
     {
@@ -970,34 +969,65 @@
     },
     {
       "date": "2026-12-16",
-      "nav": 0.98954155,
-      "drawdown": -0.010458450000000008,
-      "equity": 4947707.75,
+      "nav": 0.989265492,
+      "drawdown": -0.010734507999999976,
+      "equity": 4946327.46,
       "hub_cash": 0.0,
       "sleeves": {
         "shan": {
           "nav": 0.979541,
-          "weight": 0.29696812630050756,
+          "weight": 0.297050996296149,
           "equity": 1469311.5
         },
         "fire": {
           "nav": 1.0,
-          "weight": 0.30317069556098986,
+          "weight": 0.30325529640530513,
           "equity": 1500000.0
         },
         "feng": {
           "nav": 0.97216845,
-          "weight": 0.19648865679263292,
+          "weight": 0.19654348764042404,
           "equity": 972168.45
         },
         "lin": {
-          "nav": 1.0062278,
-          "weight": 0.20337252134586972,
-          "equity": 1006227.8
+          "nav": 1.00484751,
+          "weight": 0.20315021965812188,
+          "equity": 1004847.51
         }
       },
       "hs300tr": 1.003869541182974,
       "equity_fund": 0.9786700832077943
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 0.9826836619999999,
+      "drawdown": -0.017316338000000098,
+      "equity": 4913418.31,
+      "hub_cash": 0.0,
+      "sleeves": {
+        "shan": {
+          "nav": 0.96189038,
+          "weight": 0.29365209289497685,
+          "equity": 1442835.57
+        },
+        "fire": {
+          "nav": 1.0,
+          "weight": 0.30528644323792575,
+          "equity": 1500000.0
+        },
+        "feng": {
+          "nav": 0.96727755,
+          "weight": 0.19686448190892994,
+          "equity": 967277.55
+        },
+        "lin": {
+          "nav": 1.0033051899999998,
+          "weight": 0.20419698195816754,
+          "equity": 1003305.19
+        }
+      },
+      "hs300tr": 1.003201165887733,
+      "equity_fund": 0.9766426851760598
     }
   ],
   "benchmarks": {
@@ -2109,7 +2139,7 @@
   },
   "ledger": {
     "schema": "ledger-v1",
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "note": "账本来自本次模拟的成交、信号和持仓，不是子组合旧纸面账户，也不是券商交割。",
     "filled": [
       {
@@ -3701,11 +3731,11 @@
         "shares": 82781.0,
         "industry": null,
         "industry_source": null,
-        "close": 4.735,
-        "price_date": "2026-12-16",
+        "close": 4.535,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 334387.93
+        "market_value": 320263.84
       },
       {
         "sleeve": "shan",
@@ -3716,11 +3746,11 @@
         "shares": 14390.0,
         "industry": null,
         "industry_source": null,
-        "close": 26.34,
-        "price_date": "2026-12-16",
+        "close": 26.02,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 323352.71
+        "market_value": 319424.36
       },
       {
         "sleeve": "shan",
@@ -3731,11 +3761,11 @@
         "shares": 38764.0,
         "industry": null,
         "industry_source": null,
-        "close": 10.07,
-        "price_date": "2026-12-16",
+        "close": 10.02,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 333010.55
+        "market_value": 331357.08
       },
       {
         "sleeve": "shan",
@@ -3746,11 +3776,11 @@
         "shares": 26000.0,
         "industry": null,
         "industry_source": null,
-        "close": 5.47,
-        "price_date": "2026-12-16",
+        "close": 5.4,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 142220.0
+        "market_value": 140400.0
       },
       {
         "sleeve": "shan",
@@ -3761,11 +3791,11 @@
         "shares": 6600.0,
         "industry": null,
         "industry_source": null,
-        "close": 50.3,
-        "price_date": "2026-12-16",
+        "close": 49.55,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 331980.0
+        "market_value": 327030.0
       },
       {
         "sleeve": "feng",
@@ -3776,11 +3806,11 @@
         "shares": 163400.0,
         "industry": "消费",
         "industry_source": "board_sector",
-        "close": 0.73,
-        "price_date": "2026-12-16",
+        "close": 0.725,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 119282.0
+        "market_value": 118465.0
       },
       {
         "sleeve": "feng",
@@ -3791,11 +3821,11 @@
         "shares": 84800.0,
         "industry": "家电",
         "industry_source": "board_sector",
-        "close": 1.426,
-        "price_date": "2026-12-16",
+        "close": 1.429,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120924.8
+        "market_value": 121179.2
       },
       {
         "sleeve": "feng",
@@ -3806,11 +3836,11 @@
         "shares": 35800.0,
         "industry": "红利",
         "industry_source": "board_sector",
-        "close": 3.449,
-        "price_date": "2026-12-16",
+        "close": 3.43,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 123474.2
+        "market_value": 122794.0
       },
       {
         "sleeve": "feng",
@@ -3821,11 +3851,11 @@
         "shares": 314600.0,
         "industry": "医药",
         "industry_source": "board_sector",
-        "close": 0.386,
-        "price_date": "2026-12-16",
+        "close": 0.38,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 121435.6
+        "market_value": 119548.0
       },
       {
         "sleeve": "feng",
@@ -3836,11 +3866,11 @@
         "shares": 360000.0,
         "industry": "医疗",
         "industry_source": "board_sector",
-        "close": 0.335,
-        "price_date": "2026-12-16",
+        "close": 0.336,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120600.0
+        "market_value": 120960.0
       },
       {
         "sleeve": "feng",
@@ -3851,11 +3881,11 @@
         "shares": 254800.0,
         "industry": "白酒",
         "industry_source": "board_sector",
-        "close": 0.469,
-        "price_date": "2026-12-16",
+        "close": 0.465,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 119501.2
+        "market_value": 118482.0
       },
       {
         "sleeve": "feng",
@@ -3866,11 +3896,11 @@
         "shares": 135600.0,
         "industry": "银行",
         "industry_source": "board_sector",
-        "close": 0.892,
-        "price_date": "2026-12-16",
+        "close": 0.889,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120955.2
+        "market_value": 120548.4
       },
       {
         "sleeve": "feng",
@@ -3881,11 +3911,11 @@
         "shares": 138900.0,
         "industry": "机器人",
         "industry_source": "board_sector",
-        "close": 0.902,
-        "price_date": "2026-12-16",
+        "close": 0.897,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 125287.8
+        "market_value": 124593.3
       },
       {
         "sleeve": "lin",
@@ -3911,11 +3941,11 @@
         "shares": 208548.08,
         "industry": null,
         "industry_source": null,
-        "close": 1.2795,
-        "price_date": "2026-12-16",
+        "close": 1.2703,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 266837.27
+        "market_value": 264918.63
       },
       {
         "sleeve": "lin",
@@ -3926,11 +3956,11 @@
         "shares": 83627.85,
         "industry": null,
         "industry_source": null,
-        "close": 2.0572,
-        "price_date": "2026-12-16",
+        "close": 2.0617,
+        "price_date": "2026-12-17",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 172039.21
+        "market_value": 172415.54
       }
     ],
     "fees": {
@@ -3956,12 +3986,12 @@
   "risk": {
     "schema": "risk-v1",
     "display_only": true,
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "note": "超线只展示，不改规则，不自动调仓。不模拟融资。",
     "band_note": "区间按战略权重和允许带宽计算。本仪表不因此下单；既有收盘越界再平衡仍只按原规则执行。",
     "drawdown": {
-      "current_signed": -0.010458450000000008,
-      "magnitude": 0.010458450000000008,
+      "current_signed": -0.017316338000000098,
+      "magnitude": 0.017316338000000098,
       "enabled": true,
       "levels": [
         {
@@ -3969,7 +3999,7 @@
           "action": "warn",
           "note": "仅预警，不调仓",
           "targets": null,
-          "distance": 0.08954155,
+          "distance": 0.08268366199999991,
           "reached": false
         },
         {
@@ -3980,7 +4010,7 @@
             "fire": 0.15,
             "feng": 0.15
           },
-          "distance": 0.13954155,
+          "distance": 0.1326836619999999,
           "reached": false
         },
         {
@@ -3991,7 +4021,7 @@
             "fire": 0.05,
             "feng": 0.1
           },
-          "distance": 0.18954155,
+          "distance": 0.1826836619999999,
           "reached": false
         }
       ],
@@ -4018,12 +4048,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.29696812630050756,
+        "weight": 0.29365209289497685,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.04696812630050756,
-        "distance_to_high": 0.053031873699492416,
+        "distance_to_low": 0.043652092894976846,
+        "distance_to_high": 0.05634790710502313,
         "id": "shan",
         "name": "五绝归山",
         "board": "山部",
@@ -4034,12 +4064,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.30317069556098986,
+        "weight": 0.30528644323792575,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.053170695560989856,
-        "distance_to_high": 0.04682930443901012,
+        "distance_to_low": 0.05528644323792575,
+        "distance_to_high": 0.044713556762074225,
         "id": "fire",
         "name": "四王盗火",
         "board": "火部",
@@ -4050,12 +4080,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.19648865679263292,
+        "weight": 0.19686448190892994,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.04648865679263289,
-        "distance_to_high": 0.053511343207367085,
+        "distance_to_low": 0.04686448190892992,
+        "distance_to_high": 0.05313551809107006,
         "id": "feng",
         "name": "八友御风",
         "board": "风部",
@@ -4066,12 +4096,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.20337252134586972,
+        "weight": 0.20419698195816754,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.0533725213458697,
-        "distance_to_high": 0.04662747865413028,
+        "distance_to_low": 0.05419698195816752,
+        "distance_to_high": 0.045803018041832455,
         "id": "lin",
         "name": "六仙出林",
         "board": "林部",
@@ -4094,8 +4124,8 @@
       "rows": [
         {
           "industry": "医疗",
-          "market_value": 120600.0,
-          "weight_of_total": 0.024374923923103583,
+          "market_value": 120960.0,
+          "weight_of_total": 0.024618298782706334,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4110,8 +4140,8 @@
         },
         {
           "industry": "医药",
-          "market_value": 121435.6,
-          "weight_of_total": 0.02454381021191076,
+          "market_value": 119548.0,
+          "weight_of_total": 0.0243309224774717,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4126,8 +4156,8 @@
         },
         {
           "industry": "家电",
-          "market_value": 120924.8,
-          "weight_of_total": 0.02444057048438239,
+          "market_value": 121179.2,
+          "weight_of_total": 0.02466291130827817,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4142,8 +4172,8 @@
         },
         {
           "industry": "机器人",
-          "market_value": 125287.8,
-          "weight_of_total": 0.02532239298087079,
+          "market_value": 124593.3,
+          "weight_of_total": 0.02535776360551724,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4158,8 +4188,8 @@
         },
         {
           "industry": "消费",
-          "market_value": 119282.0,
-          "weight_of_total": 0.024108537938603992,
+          "market_value": 118465.0,
+          "weight_of_total": 0.02411050566545392,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4174,8 +4204,8 @@
         },
         {
           "industry": "白酒",
-          "market_value": 119501.2,
-          "weight_of_total": 0.024152841282915304,
+          "market_value": 118482.0,
+          "weight_of_total": 0.02411396557847728,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4190,8 +4220,8 @@
         },
         {
           "industry": "红利",
-          "market_value": 123474.2,
-          "weight_of_total": 0.024955839398557847,
+          "market_value": 122794.0,
+          "weight_of_total": 0.02499156234063857,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4206,8 +4236,8 @@
         },
         {
           "industry": "银行",
-          "market_value": 120955.2,
-          "weight_of_total": 0.024446714743812426,
+          "market_value": 120548.4,
+          "weight_of_total": 0.024534528182681845,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4228,7 +4258,7 @@
           "code": "03998",
           "name": "波司登",
           "kind": "hk_stock",
-          "market_value": 334387.93,
+          "market_value": 320263.84,
           "reason": "行业分类缺失"
         },
         {
@@ -4237,7 +4267,7 @@
           "code": "06049",
           "name": "保利物业",
           "kind": "hk_stock",
-          "market_value": 323352.71,
+          "market_value": 319424.36,
           "reason": "行业分类缺失"
         },
         {
@@ -4246,7 +4276,7 @@
           "code": "06862",
           "name": "海底捞",
           "kind": "hk_stock",
-          "market_value": 333010.55,
+          "market_value": 331357.08,
           "reason": "行业分类缺失"
         },
         {
@@ -4255,7 +4285,7 @@
           "code": "601528",
           "name": "瑞丰银行",
           "kind": "ashare_stock",
-          "market_value": 142220.0,
+          "market_value": 140400.0,
           "reason": "行业分类缺失"
         },
         {
@@ -4264,7 +4294,7 @@
           "code": "603605",
           "name": "珀莱雅",
           "kind": "ashare_stock",
-          "market_value": 331980.0,
+          "market_value": 327030.0,
           "reason": "行业分类缺失"
         },
         {
@@ -4282,7 +4312,7 @@
           "code": "160613",
           "name": "鹏华盛世创新混合(LOF)A",
           "kind": "fund",
-          "market_value": 266837.27,
+          "market_value": 264918.63,
           "reason": "行业分类缺失"
         },
         {
@@ -4291,7 +4321,7 @@
           "code": "202019",
           "name": "南方策略优化混合",
           "kind": "fund",
-          "market_value": 172039.21,
+          "market_value": 172415.54,
           "reason": "行业分类缺失"
         }
       ],
@@ -4300,8 +4330,8 @@
       "action": "仅报告，不强制调仓"
     },
     "freshness": {
-      "asof": "2026-12-16",
-      "updated_at": "2026-12-17 03:44",
+      "asof": "2026-12-17",
+      "updated_at": "2026-12-18 00:11",
       "lagging": [
         {
           "sleeve": "lin",
@@ -4339,7 +4369,7 @@
   ],
   "gaps": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "reason": "部分持仓缺当日价格，已沿用最近收盘"
     },
     {

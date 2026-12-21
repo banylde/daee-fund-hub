@@ -1,106 +1,166 @@
 {
   "disclaimer": "模拟盘，非投资建议。虚拟资金，不接券商，不动真钱。",
-  "updated_at": "2026-12-19 00:00",
-  "asof": "2026-12-18",
+  "updated_at": "2026-12-22 03:37",
+  "asof": "2026-12-21",
   "started": true,
   "has_changes": true,
   "kinds": [
     "子组合调仓"
   ],
-  "logs": [
+  "logs": [],
+  "trades": [
     {
-      "date": "2026-12-18",
-      "type": "sleeve_trade",
-      "sleeve": "shan",
-      "status": "signal",
-      "reason": "正式名单",
-      "changes": [
-        "保利物业 触发硬规则(20日均成交额0.17亿港元<门槛)→移出",
-        "宁德时代 补入空位"
-      ],
-      "holdings": [
-        {
-          "code": "603605",
-          "name": "珀莱雅",
-          "weight": 22.5
-        },
-        {
-          "code": "06862",
-          "name": "海底捞",
-          "weight": 22.5
-        },
-        {
-          "code": "03998",
-          "name": "波司登",
-          "weight": 22.5
-        },
-        {
-          "code": "300750",
-          "name": "宁德时代",
-          "weight": 22.5
-        },
-        {
-          "code": "601528",
-          "name": "瑞丰银行",
-          "weight": 10.0
-        }
-      ],
-      "excluded": []
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "510880",
+      "name": "红利ETF",
+      "side": "sell",
+      "shares": 800,
+      "open": 3.449,
+      "price": 3.446,
+      "notional": 2756.8,
+      "commission": 0.83,
+      "stamp": 0.0,
+      "slippage": 2.4,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
     },
     {
-      "date": "2026-12-18",
-      "type": "sleeve_trade",
+      "date": "2026-12-21",
       "sleeve": "feng",
-      "status": "signal",
-      "reason": "正式名单",
-      "changes": [
-        "煤炭ETF(74.6) 替换 医药ETF(38.9)",
-        "汽车ETF(66.4) 替换 银行ETF(41.1)"
-      ],
-      "holdings": [
-        {
-          "code": "512690",
-          "name": "酒ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "562500",
-          "name": "机器人ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "512170",
-          "name": "医疗ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "515220",
-          "name": "煤炭ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "159928",
-          "name": "消费ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "159996",
-          "name": "家电ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "516110",
-          "name": "汽车ETF",
-          "weight": 12.5
-        },
-        {
-          "code": "510880",
-          "name": "红利ETF",
-          "weight": 12.5
-        }
-      ],
-      "excluded": []
+      "code": "512010",
+      "name": "医药ETF",
+      "side": "sell",
+      "shares": 314600.0,
+      "open": 0.383,
+      "price": 0.383,
+      "notional": 120491.8,
+      "commission": 36.15,
+      "stamp": 0.0,
+      "slippage": 0.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "512800",
+      "name": "银行ETF",
+      "side": "sell",
+      "shares": 135600.0,
+      "open": 0.893,
+      "price": 0.892,
+      "notional": 120955.2,
+      "commission": 36.29,
+      "stamp": 0.0,
+      "slippage": 135.6,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "562500",
+      "name": "机器人ETF",
+      "side": "sell",
+      "shares": 1600,
+      "open": 0.88,
+      "price": 0.879,
+      "notional": 1406.4,
+      "commission": 0.42,
+      "stamp": 0.0,
+      "slippage": 1.6,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "159928",
+      "name": "消费ETF",
+      "side": "buy",
+      "shares": 2700,
+      "open": 0.727,
+      "price": 0.728,
+      "notional": 1965.6,
+      "commission": 0.59,
+      "stamp": 0.0,
+      "slippage": 2.7,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "159996",
+      "name": "家电ETF",
+      "side": "buy",
+      "shares": 200,
+      "open": 1.421,
+      "price": 1.422,
+      "notional": 284.4,
+      "commission": 0.09,
+      "stamp": 0.0,
+      "slippage": 0.2,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "512690",
+      "name": "酒ETF",
+      "side": "buy",
+      "shares": 3100,
+      "open": 0.469,
+      "price": 0.469,
+      "notional": 1453.9,
+      "commission": 0.44,
+      "stamp": 0.0,
+      "slippage": 0.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "515220",
+      "name": "煤炭ETF",
+      "side": "buy",
+      "shares": 99000,
+      "open": 1.22,
+      "price": 1.221,
+      "notional": 120879.0,
+      "commission": 36.26,
+      "stamp": 0.0,
+      "slippage": 99.0,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
+    },
+    {
+      "date": "2026-12-21",
+      "sleeve": "feng",
+      "code": "516110",
+      "name": "汽车ETF",
+      "side": "buy",
+      "shares": 115200,
+      "open": 1.049,
+      "price": 1.05,
+      "notional": 120960.0,
+      "commission": 36.29,
+      "stamp": 0.0,
+      "slippage": 115.2,
+      "note": "按正式名单调仓",
+      "kind": "etf",
+      "fx": 1.0
     }
-  ],
-  "trades": []
+  ]
 }

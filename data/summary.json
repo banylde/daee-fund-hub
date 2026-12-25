@@ -4,15 +4,15 @@
   "started": true,
   "reason": null,
   "start_date": "2026-11-16",
-  "asof": "2026-12-24",
-  "updated_at": "2026-12-25 00:57",
+  "asof": "2026-12-25",
+  "updated_at": "2026-12-26 00:57",
   "timezone": "Asia/Shanghai",
   "currency": "CNY",
   "initial_cash": 5000000,
-  "nav": 0.990019958,
-  "equity": 4950099.79,
+  "nav": 0.987935246,
+  "equity": 4939676.23,
   "hub_cash": 0.0,
-  "drawdown": -0.009980042000000022,
+  "drawdown": -0.012064753999999955,
   "max_drawdown": -0.034241069999999874,
   "peak_nav": 1.0,
   "weights": [
@@ -25,23 +25,14 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.2962313190053892,
-      "equity": 1466374.59,
-      "nav": 0.9775830600000001,
+      "weight": 0.29658433504254184,
+      "equity": 1465030.59,
+      "nav": 0.97668706,
       "cash": 4362.47,
-      "contribution": -0.006725081999999983,
+      "contribution": -0.006993881999999983,
       "official": {
-        "asof": "2026-12-18",
+        "asof": "2026-12-25",
         "holdings": [
-          {
-            "code": "06049",
-            "name": "保利物业",
-            "weight": 22.5,
-            "kind": "hk_stock",
-            "market": "hk",
-            "industry": "房地产",
-            "industry_source": "board_ind"
-          },
           {
             "code": "603605",
             "name": "珀莱雅",
@@ -77,9 +68,21 @@
             "market": "sh",
             "industry": "银行",
             "industry_source": "board_ind"
+          },
+          {
+            "code": "300627",
+            "name": "华测导航",
+            "weight": 22.5,
+            "kind": "ashare_stock",
+            "market": "sz",
+            "industry": "通信",
+            "industry_source": "board_ind"
           }
         ],
-        "changes": []
+        "changes": [
+          "保利物业 触发硬规则(20日均成交额0.16亿港元<门槛)→移出",
+          "华测导航 补入空位"
+        ]
       }
     },
     {
@@ -91,13 +94,13 @@
       "band": 0.05,
       "low": 0.25,
       "high": 0.35,
-      "weight": 0.3030241941849823,
+      "weight": 0.303663626957996,
       "equity": 1500000.0,
       "nav": 1.0,
       "cash": 1500000.0,
       "contribution": 0.0,
       "official": {
-        "asof": "2026-12-24",
+        "asof": "2026-12-25",
         "holdings": [],
         "changes": [
           "没有题材同时通过催化、梯队、容量、天数",
@@ -115,13 +118,13 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.19731351516854975,
-      "equity": 976721.59,
-      "nav": 0.9767215899999999,
+      "weight": 0.19619579196590378,
+      "equity": 969143.69,
+      "nav": 0.9691436899999999,
       "cash": 627.59,
-      "contribution": -0.0046556820000000065,
+      "contribution": -0.0061712620000000116,
       "official": {
-        "asof": "2026-12-18",
+        "asof": "2026-12-25",
         "holdings": [
           {
             "code": "512690",
@@ -130,33 +133,6 @@
             "kind": "etf",
             "market": "sh",
             "industry": "白酒",
-            "industry_source": "board_sector"
-          },
-          {
-            "code": "562500",
-            "name": "机器人ETF",
-            "weight": 12.5,
-            "kind": "etf",
-            "market": "sh",
-            "industry": "机器人",
-            "industry_source": "board_sector"
-          },
-          {
-            "code": "512170",
-            "name": "医疗ETF",
-            "weight": 12.5,
-            "kind": "etf",
-            "market": "sh",
-            "industry": "医疗",
-            "industry_source": "board_sector"
-          },
-          {
-            "code": "515220",
-            "name": "煤炭ETF",
-            "weight": 12.5,
-            "kind": "etf",
-            "market": "sh",
-            "industry": "煤炭",
             "industry_source": "board_sector"
           },
           {
@@ -169,21 +145,21 @@
             "industry_source": "board_sector"
           },
           {
-            "code": "159996",
-            "name": "家电ETF",
-            "weight": 12.5,
-            "kind": "etf",
-            "market": "sz",
-            "industry": "家电",
-            "industry_source": "board_sector"
-          },
-          {
             "code": "516110",
             "name": "汽车ETF",
             "weight": 12.5,
             "kind": "etf",
             "market": "sh",
             "industry": "汽车",
+            "industry_source": "board_sector"
+          },
+          {
+            "code": "562500",
+            "name": "机器人ETF",
+            "weight": 12.5,
+            "kind": "etf",
+            "market": "sh",
+            "industry": "机器人",
             "industry_source": "board_sector"
           },
           {
@@ -194,11 +170,38 @@
             "market": "sh",
             "industry": "红利",
             "industry_source": "board_sector"
+          },
+          {
+            "code": "159930",
+            "name": "能源ETF",
+            "weight": 12.5,
+            "kind": "etf",
+            "market": "sz",
+            "industry": "石油/能源",
+            "industry_source": "board_sector"
+          },
+          {
+            "code": "512800",
+            "name": "银行ETF",
+            "weight": 12.5,
+            "kind": "etf",
+            "market": "sh",
+            "industry": "银行",
+            "industry_source": "board_sector"
+          },
+          {
+            "code": "512170",
+            "name": "医疗ETF",
+            "weight": 12.5,
+            "kind": "etf",
+            "market": "sh",
+            "industry": "医疗",
+            "industry_source": "board_sector"
           }
         ],
         "changes": [
-          "煤炭ETF(74.6) 替换 医药ETF(38.9)",
-          "汽车ETF(66.4) 替换 银行ETF(41.1)"
+          "能源ETF(84.6) 替换 家电ETF(57.9)",
+          "银行ETF(83.6) 替换 煤炭ETF(64.3)"
         ]
       }
     },
@@ -211,11 +214,11 @@
       "band": 0.05,
       "low": 0.15000000000000002,
       "high": 0.25,
-      "weight": 0.20343097164107876,
-      "equity": 1007003.61,
-      "nav": 1.00700361,
+      "weight": 0.20355624603355832,
+      "equity": 1005501.95,
+      "nav": 1.00550195,
       "cash": 326798.14,
-      "contribution": 0.0014007219999999973,
+      "contribution": 0.0011003899999999906,
       "official": {
         "asof": "2026-11-16",
         "holdings": [
@@ -279,10 +282,10 @@
     }
   ],
   "contribution": {
-    "shan": -0.006725081999999983,
+    "shan": -0.006993881999999983,
     "fire": 0.0,
-    "feng": -0.0046556820000000065,
-    "lin": 0.0014007219999999973
+    "feng": -0.0061712620000000116,
+    "lin": 0.0011003899999999906
   },
   "curves": [
     {
@@ -1127,33 +1130,63 @@
     },
     {
       "date": "2026-12-24",
-      "nav": 0.990019958,
-      "drawdown": -0.009980042000000022,
-      "equity": 4950099.79,
+      "nav": 0.990169628,
+      "drawdown": -0.009830372000000032,
+      "equity": 4950848.14,
       "hub_cash": 0.0,
       "sleeves": {
         "shan": {
           "nav": 0.9775830600000001,
-          "weight": 0.2962313190053892,
+          "weight": 0.2961865418881542,
           "equity": 1466374.59
         },
         "fire": {
           "nav": 1.0,
-          "weight": 0.3030241941849823,
+          "weight": 0.30297839028445744,
           "equity": 1500000.0
         },
         "feng": {
           "nav": 0.9767215899999999,
-          "weight": 0.19731351516854975,
+          "weight": 0.19728369006285054,
           "equity": 976721.59
         },
         "lin": {
-          "nav": 1.00700361,
-          "weight": 0.20343097164107876,
-          "equity": 1007003.61
+          "nav": 1.00775196,
+          "weight": 0.20355137776453794,
+          "equity": 1007751.96
         }
       },
       "hs300tr": 0.9873611739283381
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 0.987935246,
+      "drawdown": -0.012064753999999955,
+      "equity": 4939676.23,
+      "hub_cash": 0.0,
+      "sleeves": {
+        "shan": {
+          "nav": 0.97668706,
+          "weight": 0.29658433504254184,
+          "equity": 1465030.59
+        },
+        "fire": {
+          "nav": 1.0,
+          "weight": 0.303663626957996,
+          "equity": 1500000.0
+        },
+        "feng": {
+          "nav": 0.9691436899999999,
+          "weight": 0.19619579196590378,
+          "equity": 969143.69
+        },
+        "lin": {
+          "nav": 1.00550195,
+          "weight": 0.20355624603355832,
+          "equity": 1005501.95
+        }
+      },
+      "hs300tr": 0.9806623448414493
     }
   ],
   "benchmarks": {
@@ -1548,7 +1581,7 @@
       "type": "sleeve_trade",
       "sleeve": "feng",
       "status": "signal",
-      "reason": "正式名单",
+      "reason": "煤炭ETF(74.6) 替换 医药ETF(38.9)；汽车ETF(66.4) 替换 银行ETF(41.1)",
       "changes": [
         "煤炭ETF(74.6) 替换 医药ETF(38.9)",
         "汽车ETF(66.4) 替换 银行ETF(41.1)"
@@ -1592,6 +1625,99 @@
         {
           "code": "510880",
           "name": "红利ETF",
+          "weight": 12.5
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "date": "2026-12-25",
+      "type": "sleeve_trade",
+      "sleeve": "shan",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "保利物业 触发硬规则(20日均成交额0.16亿港元<门槛)→移出",
+        "华测导航 补入空位"
+      ],
+      "holdings": [
+        {
+          "code": "603605",
+          "name": "珀莱雅",
+          "weight": 22.5
+        },
+        {
+          "code": "06862",
+          "name": "海底捞",
+          "weight": 22.5
+        },
+        {
+          "code": "03998",
+          "name": "波司登",
+          "weight": 22.5
+        },
+        {
+          "code": "601528",
+          "name": "瑞丰银行",
+          "weight": 10.0
+        },
+        {
+          "code": "300627",
+          "name": "华测导航",
+          "weight": 22.5
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "date": "2026-12-25",
+      "type": "sleeve_trade",
+      "sleeve": "feng",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "能源ETF(84.6) 替换 家电ETF(57.9)",
+        "银行ETF(83.6) 替换 煤炭ETF(64.3)"
+      ],
+      "holdings": [
+        {
+          "code": "512690",
+          "name": "酒ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159928",
+          "name": "消费ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "516110",
+          "name": "汽车ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "562500",
+          "name": "机器人ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "510880",
+          "name": "红利ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159930",
+          "name": "能源ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512800",
+          "name": "银行ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512170",
+          "name": "医疗ETF",
           "weight": 12.5
         }
       ],
@@ -2319,7 +2445,7 @@
   },
   "ledger": {
     "schema": "ledger-v1",
-    "asof": "2026-12-24",
+    "asof": "2026-12-25",
     "note": "账本来自本次模拟的成交、信号和持仓，不是子组合旧纸面账户，也不是券商交割。",
     "filled": [
       {
@@ -3729,7 +3855,216 @@
         "fee_total": 151.49
       }
     ],
-    "pending": [],
+    "pending": [
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "159928",
+        "name": "消费ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 166100.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "159930",
+        "name": "能源ETF",
+        "side": "buy",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 0.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "159996",
+        "name": "家电ETF",
+        "side": "sell",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 0,
+        "current_shares": 85000.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "510880",
+        "name": "红利ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 35000.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512170",
+        "name": "医疗ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 360000.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512690",
+        "name": "酒ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 257900.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "512800",
+        "name": "银行ETF",
+        "side": "buy",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 0.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "515220",
+        "name": "煤炭ETF",
+        "side": "sell",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 0,
+        "current_shares": 99000.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "516110",
+        "name": "汽车ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 115200.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "feng",
+        "sleeve_name": "风部",
+        "code": "562500",
+        "name": "机器人ETF",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 12.5,
+        "current_shares": 137300.0,
+        "kind": "etf"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "03998",
+        "name": "波司登",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 22.5,
+        "current_shares": 82568.0,
+        "kind": "hk_stock"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "06049",
+        "name": "保利物业",
+        "side": "sell",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 0,
+        "current_shares": 14353.0,
+        "kind": "hk_stock"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "06862",
+        "name": "海底捞",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 22.5,
+        "current_shares": 38664.0,
+        "kind": "hk_stock"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "300627",
+        "name": "华测导航",
+        "side": "buy",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 22.5,
+        "current_shares": 0.0,
+        "kind": "ashare_stock"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "601528",
+        "name": "瑞丰银行",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 10.0,
+        "current_shares": 26000.0,
+        "kind": "ashare_stock"
+      },
+      {
+        "status": "signal",
+        "sleeve": "shan",
+        "sleeve_name": "山部",
+        "code": "603605",
+        "name": "珀莱雅",
+        "side": "adjust",
+        "since": "2026-12-25",
+        "reason": "已发信号尚未成交，待次日开盘。股数与价格待开盘确定，不估算。信号：正式名单",
+        "target_weight": 22.5,
+        "current_shares": 6600.0,
+        "kind": "ashare_stock"
+      }
+    ],
     "locks": [
       {
         "sleeve": "shan",
@@ -4074,13 +4409,13 @@
         "name": "波司登",
         "kind": "hk_stock",
         "shares": 82568.0,
-        "industry": null,
-        "industry_source": null,
-        "close": 4.65,
-        "price_date": "2026-12-24",
-        "price_gap": false,
+        "industry": "纺织服饰",
+        "industry_source": "board_ind",
+        "close": null,
+        "price_date": null,
+        "price_gap": true,
         "fx_gap": false,
-        "market_value": 328384.91
+        "market_value": null
       },
       {
         "sleeve": "shan",
@@ -4091,11 +4426,11 @@
         "shares": 14353.0,
         "industry": null,
         "industry_source": null,
-        "close": 26.5,
-        "price_date": "2026-12-24",
-        "price_gap": false,
+        "close": null,
+        "price_date": null,
+        "price_gap": true,
         "fx_gap": false,
-        "market_value": 325317.2
+        "market_value": null
       },
       {
         "sleeve": "shan",
@@ -4104,13 +4439,13 @@
         "name": "海底捞",
         "kind": "hk_stock",
         "shares": 38664.0,
-        "industry": null,
-        "industry_source": null,
-        "close": 10.56,
-        "price_date": "2026-12-24",
-        "price_gap": false,
+        "industry": "社会服务",
+        "industry_source": "board_ind",
+        "close": null,
+        "price_date": null,
+        "price_gap": true,
         "fx_gap": false,
-        "market_value": 349212.01
+        "market_value": null
       },
       {
         "sleeve": "shan",
@@ -4119,13 +4454,13 @@
         "name": "瑞丰银行",
         "kind": "ashare_stock",
         "shares": 26000.0,
-        "industry": null,
-        "industry_source": null,
-        "close": 5.44,
-        "price_date": "2026-12-24",
+        "industry": "银行",
+        "industry_source": "board_ind",
+        "close": 5.5,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 141440.0
+        "market_value": 143000.0
       },
       {
         "sleeve": "shan",
@@ -4134,13 +4469,13 @@
         "name": "珀莱雅",
         "kind": "ashare_stock",
         "shares": 6600.0,
-        "industry": null,
-        "industry_source": null,
-        "close": 48.13,
-        "price_date": "2026-12-24",
+        "industry": "美容护理",
+        "industry_source": "board_ind",
+        "close": 47.69,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 317658.0
+        "market_value": 314754.0
       },
       {
         "sleeve": "feng",
@@ -4151,11 +4486,11 @@
         "shares": 166100.0,
         "industry": "消费",
         "industry_source": "board_sector",
-        "close": 0.725,
-        "price_date": "2026-12-24",
+        "close": 0.728,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120422.5
+        "market_value": 120920.8
       },
       {
         "sleeve": "feng",
@@ -4166,11 +4501,11 @@
         "shares": 85000.0,
         "industry": "家电",
         "industry_source": "board_sector",
-        "close": 1.412,
-        "price_date": "2026-12-24",
+        "close": 1.394,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120020.0
+        "market_value": 118490.0
       },
       {
         "sleeve": "feng",
@@ -4181,11 +4516,11 @@
         "shares": 35000.0,
         "industry": "红利",
         "industry_source": "board_sector",
-        "close": 3.458,
-        "price_date": "2026-12-24",
+        "close": 3.47,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 121030.0
+        "market_value": 121450.0
       },
       {
         "sleeve": "feng",
@@ -4196,11 +4531,11 @@
         "shares": 360000.0,
         "industry": "医疗",
         "industry_source": "board_sector",
-        "close": 0.343,
-        "price_date": "2026-12-24",
+        "close": 0.337,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 123480.0
+        "market_value": 121320.0
       },
       {
         "sleeve": "feng",
@@ -4211,11 +4546,11 @@
         "shares": 257900.0,
         "industry": "白酒",
         "industry_source": "board_sector",
-        "close": 0.469,
-        "price_date": "2026-12-24",
+        "close": 0.471,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 120955.1
+        "market_value": 121470.9
       },
       {
         "sleeve": "feng",
@@ -4226,11 +4561,11 @@
         "shares": 99000.0,
         "industry": "煤炭",
         "industry_source": "board_sector",
-        "close": 1.205,
-        "price_date": "2026-12-24",
+        "close": 1.195,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 119295.0
+        "market_value": 118305.0
       },
       {
         "sleeve": "feng",
@@ -4241,11 +4576,11 @@
         "shares": 115200.0,
         "industry": "汽车",
         "industry_source": "board_sector",
-        "close": 1.079,
-        "price_date": "2026-12-24",
+        "close": 1.07,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 124300.8
+        "market_value": 123264.0
       },
       {
         "sleeve": "feng",
@@ -4256,11 +4591,11 @@
         "shares": 137300.0,
         "industry": "机器人",
         "industry_source": "board_sector",
-        "close": 0.922,
-        "price_date": "2026-12-24",
+        "close": 0.898,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 126590.6
+        "market_value": 123295.4
       },
       {
         "sleeve": "lin",
@@ -4286,11 +4621,11 @@
         "shares": 208548.08,
         "industry": null,
         "industry_source": null,
-        "close": 1.2965,
-        "price_date": "2026-12-24",
+        "close": 1.2973,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 270382.59
+        "market_value": 270549.42
       },
       {
         "sleeve": "lin",
@@ -4301,11 +4636,11 @@
         "shares": 83627.85,
         "industry": null,
         "industry_source": null,
-        "close": 2.0211,
-        "price_date": "2026-12-24",
+        "close": 1.9922,
+        "price_date": "2026-12-25",
         "price_gap": false,
         "fx_gap": false,
-        "market_value": 169020.25
+        "market_value": 166603.4
       }
     ],
     "fees": {
@@ -4331,12 +4666,12 @@
   "risk": {
     "schema": "risk-v1",
     "display_only": true,
-    "asof": "2026-12-24",
+    "asof": "2026-12-25",
     "note": "超线只展示，不改规则，不自动调仓。不模拟融资。",
     "band_note": "区间按战略权重和允许带宽计算。本仪表不因此下单；既有收盘越界再平衡仍只按原规则执行。",
     "drawdown": {
-      "current_signed": -0.009980042000000022,
-      "magnitude": 0.009980042000000022,
+      "current_signed": -0.012064753999999955,
+      "magnitude": 0.012064753999999955,
       "enabled": true,
       "levels": [
         {
@@ -4344,7 +4679,7 @@
           "action": "warn",
           "note": "仅预警，不调仓",
           "targets": null,
-          "distance": 0.09001995799999998,
+          "distance": 0.08793524600000005,
           "reached": false
         },
         {
@@ -4355,7 +4690,7 @@
             "fire": 0.15,
             "feng": 0.15
           },
-          "distance": 0.14001995799999997,
+          "distance": 0.13793524600000004,
           "reached": false
         },
         {
@@ -4366,7 +4701,7 @@
             "fire": 0.05,
             "feng": 0.1
           },
-          "distance": 0.190019958,
+          "distance": 0.18793524600000006,
           "reached": false
         }
       ],
@@ -4393,12 +4728,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.2962313190053892,
+        "weight": 0.29658433504254184,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.04623131900538918,
-        "distance_to_high": 0.053768680994610796,
+        "distance_to_low": 0.046584335042541836,
+        "distance_to_high": 0.05341566495745814,
         "id": "shan",
         "name": "五绝归山",
         "board": "山部",
@@ -4409,12 +4744,12 @@
         "band": 0.05,
         "low": 0.25,
         "high": 0.35,
-        "weight": 0.3030241941849823,
+        "weight": 0.303663626957996,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.053024194184982276,
-        "distance_to_high": 0.0469758058150177,
+        "distance_to_low": 0.05366362695799598,
+        "distance_to_high": 0.046336373042004,
         "id": "fire",
         "name": "四王盗火",
         "board": "火部",
@@ -4425,12 +4760,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.19731351516854975,
+        "weight": 0.19619579196590378,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.04731351516854973,
-        "distance_to_high": 0.05268648483145025,
+        "distance_to_low": 0.04619579196590376,
+        "distance_to_high": 0.05380420803409622,
         "id": "feng",
         "name": "八友御风",
         "board": "风部",
@@ -4441,12 +4776,12 @@
         "band": 0.05,
         "low": 0.15000000000000002,
         "high": 0.25,
-        "weight": 0.20343097164107876,
+        "weight": 0.20355624603355832,
         "action": "仅展示",
         "inside": true,
         "status": "区间内",
-        "distance_to_low": 0.05343097164107874,
-        "distance_to_high": 0.04656902835892124,
+        "distance_to_low": 0.0535562460335583,
+        "distance_to_high": 0.04644375396644168,
         "id": "lin",
         "name": "六仙出林",
         "board": "林部",
@@ -4469,8 +4804,8 @@
       "rows": [
         {
           "industry": "医疗",
-          "market_value": 123480.0,
-          "weight_of_total": 0.02494495166530774,
+          "market_value": 121320.0,
+          "weight_of_total": 0.024560314148362714,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4485,8 +4820,8 @@
         },
         {
           "industry": "家电",
-          "market_value": 120020.0,
-          "weight_of_total": 0.024245975857387716,
+          "market_value": 118490.0,
+          "weight_of_total": 0.023987402105501963,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4501,8 +4836,8 @@
         },
         {
           "industry": "机器人",
-          "market_value": 126590.6,
-          "weight_of_total": 0.025573343037595613,
+          "market_value": 123295.4,
+          "weight_of_total": 0.024960218900824595,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4517,8 +4852,8 @@
         },
         {
           "industry": "汽车",
-          "market_value": 124300.8,
-          "weight_of_total": 0.025110766504365764,
+          "market_value": 123264.0,
+          "weight_of_total": 0.024953862208900276,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4533,8 +4868,8 @@
         },
         {
           "industry": "消费",
-          "market_value": 120422.5,
-          "weight_of_total": 0.02432728734949402,
+          "market_value": 120920.8,
+          "weight_of_total": 0.024479499135108294,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4549,8 +4884,8 @@
         },
         {
           "industry": "煤炭",
-          "market_value": 119295.0,
-          "weight_of_total": 0.024099514163531642,
+          "market_value": 118305.0,
+          "weight_of_total": 0.02394995025817714,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4565,8 +4900,8 @@
         },
         {
           "industry": "白酒",
-          "market_value": 120955.1,
-          "weight_of_total": 0.024434881140042636,
+          "market_value": 121470.9,
+          "weight_of_total": 0.024590862709234686,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4581,8 +4916,8 @@
         },
         {
           "industry": "红利",
-          "market_value": 121030.0,
-          "weight_of_total": 0.024450012148138935,
+          "market_value": 121450.0,
+          "weight_of_total": 0.024586631662699074,
           "limit": 0.3,
           "status": "未接近",
           "positions": [
@@ -4594,52 +4929,48 @@
             }
           ],
           "action": "仅报告，不强制调仓"
+        },
+        {
+          "industry": "美容护理",
+          "market_value": 314754.0,
+          "weight_of_total": 0.06371956082635805,
+          "limit": 0.3,
+          "status": "未接近",
+          "positions": [
+            {
+              "sleeve": "shan",
+              "code": "603605",
+              "name": "珀莱雅",
+              "source": "board_ind"
+            }
+          ],
+          "action": "仅报告，不强制调仓"
+        },
+        {
+          "industry": "银行",
+          "market_value": 143000.0,
+          "weight_of_total": 0.028949265769995614,
+          "limit": 0.3,
+          "status": "未接近",
+          "positions": [
+            {
+              "sleeve": "shan",
+              "code": "601528",
+              "name": "瑞丰银行",
+              "source": "board_ind"
+            }
+          ],
+          "action": "仅报告，不强制调仓"
         }
       ],
       "unclassified": [
         {
           "sleeve": "shan",
           "sleeve_name": "山部",
-          "code": "03998",
-          "name": "波司登",
-          "kind": "hk_stock",
-          "market_value": 328384.91,
-          "reason": "行业分类缺失"
-        },
-        {
-          "sleeve": "shan",
-          "sleeve_name": "山部",
           "code": "06049",
           "name": "保利物业",
           "kind": "hk_stock",
-          "market_value": 325317.2,
-          "reason": "行业分类缺失"
-        },
-        {
-          "sleeve": "shan",
-          "sleeve_name": "山部",
-          "code": "06862",
-          "name": "海底捞",
-          "kind": "hk_stock",
-          "market_value": 349212.01,
-          "reason": "行业分类缺失"
-        },
-        {
-          "sleeve": "shan",
-          "sleeve_name": "山部",
-          "code": "601528",
-          "name": "瑞丰银行",
-          "kind": "ashare_stock",
-          "market_value": 141440.0,
-          "reason": "行业分类缺失"
-        },
-        {
-          "sleeve": "shan",
-          "sleeve_name": "山部",
-          "code": "603605",
-          "name": "珀莱雅",
-          "kind": "ashare_stock",
-          "market_value": 317658.0,
+          "market_value": null,
           "reason": "行业分类缺失"
         },
         {
@@ -4657,7 +4988,7 @@
           "code": "160613",
           "name": "鹏华盛世创新混合(LOF)A",
           "kind": "fund",
-          "market_value": 270382.59,
+          "market_value": 270549.42,
           "reason": "行业分类缺失"
         },
         {
@@ -4666,18 +4997,57 @@
           "code": "202019",
           "name": "南方策略优化混合",
           "kind": "fund",
-          "market_value": 169020.25,
+          "market_value": 166603.4,
           "reason": "行业分类缺失"
         }
       ],
-      "incomplete": [],
+      "incomplete": [
+        {
+          "sleeve": "shan",
+          "sleeve_name": "山部",
+          "code": "03998",
+          "name": "波司登",
+          "kind": "hk_stock",
+          "market_value": null,
+          "industry": "纺织服饰",
+          "reason": "有行业标签但缺少截止日价格，不计入占比"
+        },
+        {
+          "sleeve": "shan",
+          "sleeve_name": "山部",
+          "code": "06862",
+          "name": "海底捞",
+          "kind": "hk_stock",
+          "market_value": null,
+          "industry": "社会服务",
+          "reason": "有行业标签但缺少截止日价格，不计入占比"
+        }
+      ],
       "method": "只加总已有行业标签且有截止日价格的持仓。股票用看板行业，ETF 用看板板块标签，不是成分股明细。没有标签的不归入其他。",
       "action": "仅报告，不强制调仓"
     },
     "freshness": {
-      "asof": "2026-12-24",
-      "updated_at": "2026-12-25 00:57",
+      "asof": "2026-12-25",
+      "updated_at": "2026-12-26 00:57",
       "lagging": [
+        {
+          "sleeve": "shan",
+          "code": "03998",
+          "name": "波司登",
+          "reason": "缺少截止日收盘价"
+        },
+        {
+          "sleeve": "shan",
+          "code": "06049",
+          "name": "保利物业",
+          "reason": "缺少截止日收盘价"
+        },
+        {
+          "sleeve": "shan",
+          "code": "06862",
+          "name": "海底捞",
+          "reason": "缺少截止日收盘价"
+        },
         {
           "sleeve": "lin",
           "code": "012060",
@@ -4689,10 +5059,13 @@
     },
     "gaps": [
       {
-        "reason": "1 只持仓缺少截止日价格或汇率，单票与行业占比留空，不沿用旧价填数。"
+        "reason": "4 只持仓缺少截止日价格或汇率，单票与行业占比留空，不沿用旧价填数。"
       },
       {
-        "reason": "8 只持仓缺少行业分类，未计入行业占比，也不归入「其他」。"
+        "reason": "4 只持仓缺少行业分类，未计入行业占比，也不归入「其他」。"
+      },
+      {
+        "reason": "2 只持仓有行业标签但缺少截止日价格，该部分不计入行业占比。"
       },
       {
         "reason": "ETF 只使用看板 sector 标签，没有成分股穿透明细；没有标签的 ETF 不计入行业占比。"
@@ -4708,22 +5081,25 @@
     "tencent-kline",
     "tencent-kline",
     "tencent-fx-spot",
-    "tencent-kline",
+    "eastmoney-kline",
     "shan latest.fx"
   ],
   "gaps": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "reason": "部分持仓缺当日价格，已沿用最近收盘"
     },
     {
       "reason": "港股印花税未单列。明细中的印花税只含 A 股股票卖出 0.05%；港股成交印花税为 0 是口径缺口，不是已计算的香港印花税。"
     },
     {
-      "reason": "1 只持仓缺少截止日价格或汇率，单票与行业占比留空，不沿用旧价填数。"
+      "reason": "4 只持仓缺少截止日价格或汇率，单票与行业占比留空，不沿用旧价填数。"
     },
     {
-      "reason": "8 只持仓缺少行业分类，未计入行业占比，也不归入「其他」。"
+      "reason": "4 只持仓缺少行业分类，未计入行业占比，也不归入「其他」。"
+    },
+    {
+      "reason": "2 只持仓有行业标签但缺少截止日价格，该部分不计入行业占比。"
     },
     {
       "reason": "ETF 只使用看板 sector 标签，没有成分股穿透明细；没有标签的 ETF 不计入行业占比。"
@@ -4732,7 +5108,7 @@
       "reason": "场外基金没有行业持仓明细，不把投资风格当成行业，不计入行业占比。"
     },
     {
-      "reason": "沪深300全收益暂不可用，已改用 腾讯 sh000300 沪深300价格指数。短窗口分红差可忽略，长窗口会低估基准。"
+      "reason": "沪深300全收益暂不可用，已改用 000300 沪深300价格指数。短窗口分红差可忽略，长窗口会低估基准。"
     },
     {
       "reason": "基准 中证偏股基金指数 缺失: em 90.930950: 请求失败 https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.930950&fields1=f1,f2,f3&fields2=f51,f52,f53,f54,f55&klt=101&fqt=1&end=20500101&lmt=120&ut=fa5fd1943c7b386f172d6893dbfba10b: Remote end closed connection without response; em 1.930950: 请求失败 https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.930950&fields1=f1,f2,f3&fields2=f51,f52,f53,f54,f55&klt=101&fqt=1&end=20500101&lmt=120&ut=fa5fd1943c7b386f172d6893dbfba10b: Remote end closed connection without response"
@@ -4743,9 +5119,9 @@
   ],
   "pending_macro": false,
   "pending_sleeve": {
-    "shan": false,
+    "shan": true,
     "fire": false,
-    "feng": false,
+    "feng": true,
     "lin": false
   }
 }

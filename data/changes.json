@@ -1,10 +1,106 @@
 {
   "disclaimer": "模拟盘，非投资建议。虚拟资金，不接券商，不动真钱。",
-  "updated_at": "2026-12-25 00:57",
-  "asof": "2026-12-24",
+  "updated_at": "2026-12-26 00:57",
+  "asof": "2026-12-25",
   "started": true,
-  "has_changes": false,
-  "kinds": [],
-  "logs": [],
+  "has_changes": true,
+  "kinds": [
+    "子组合调仓"
+  ],
+  "logs": [
+    {
+      "date": "2026-12-25",
+      "type": "sleeve_trade",
+      "sleeve": "shan",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "保利物业 触发硬规则(20日均成交额0.16亿港元<门槛)→移出",
+        "华测导航 补入空位"
+      ],
+      "holdings": [
+        {
+          "code": "603605",
+          "name": "珀莱雅",
+          "weight": 22.5
+        },
+        {
+          "code": "06862",
+          "name": "海底捞",
+          "weight": 22.5
+        },
+        {
+          "code": "03998",
+          "name": "波司登",
+          "weight": 22.5
+        },
+        {
+          "code": "601528",
+          "name": "瑞丰银行",
+          "weight": 10.0
+        },
+        {
+          "code": "300627",
+          "name": "华测导航",
+          "weight": 22.5
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "date": "2026-12-25",
+      "type": "sleeve_trade",
+      "sleeve": "feng",
+      "status": "signal",
+      "reason": "正式名单",
+      "changes": [
+        "能源ETF(84.6) 替换 家电ETF(57.9)",
+        "银行ETF(83.6) 替换 煤炭ETF(64.3)"
+      ],
+      "holdings": [
+        {
+          "code": "512690",
+          "name": "酒ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159928",
+          "name": "消费ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "516110",
+          "name": "汽车ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "562500",
+          "name": "机器人ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "510880",
+          "name": "红利ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "159930",
+          "name": "能源ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512800",
+          "name": "银行ETF",
+          "weight": 12.5
+        },
+        {
+          "code": "512170",
+          "name": "医疗ETF",
+          "weight": 12.5
+        }
+      ],
+      "excluded": []
+    }
+  ],
   "trades": []
 }

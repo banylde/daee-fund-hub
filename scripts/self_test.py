@@ -1103,6 +1103,91 @@ def test_industry_label_passthrough_does_not_guess():
     assert not blank[-1]["holdings"][0].get("industry")
 
 
+
+def test_lin_locked_exempt_codes_only():
+    import lin_company_filter
+    rules = _base_rules(start="2026-11-16", sleeves={"lin": {"id": "lin", "name": "林部", "target": 1.0, "band": 0.05}})
+    rules["lin_company_gate"] = {
+        "enabled": True,
+        "whitelist": "config/company_whitelist.json",
+        "company_map": "config/lin_fund_companies.json",
+        "locked_exempt_codes": ["519212", "008134", "026997", "968048", "006373", "027677"],
+    }
+    holdings = [
+        {"code": "519212", "name": "万家宏观择时多策略A", "weight": 16.67, "kind": "fund", "market": "fund"},
+        {"code": "008134", "name": "鹏华优选价值股票A", "weight": 16.67, "kind": "fund", "market": "fund"},
+        {"code": "026997", "name": "易方达成长景明混合A", "weight": 16.67, "kind": "fund", "market": "fund"},
+        {"code": "968048", "name": "摩根亚洲股息人民币累计", "weight": 16.67, "kind": "fund", "market": "fund"},
+        {"code": "006373", "name": "国富全球科技互联混合(QDII)人民币A", "weight": 16.66, "kind": "fund", "market": "fund"},
+        {"code": "027677", "name": "南方远航混合A", "weight": 16.66, "kind": "fund", "market": "fund"},
+        {"code": "999999", "name": "未授权非白名单基金", "weight": 10.0, "kind": "fund", "market": "fund"},
+    ]
+    kept, dropped = lin_company_filter.filter_holdings(holdings, rules)
+    assert [h["code"] for h in kept] == ["519212", "008134", "026997", "968048", "006373", "027677"], kept
+    assert [h["code"] for h in dropped] == ["999999"], dropped
+    assert all(h.get("company_gate_exempt") for h in kept)
+
+
+def test_fund_missing_nav_defers_and_retries():
+    cal = ["2026-12-31", "2027-01-04", "2027-01-05", "2027-01-06"]
+    rules = _base_rules(start="2026-12-31", sleeves={"lin": {"id": "lin", "name": "林部", "target": 1.0, "band": 0.05}})
+    rules["lin_company_gate"] = {
+        "enabled": True,
+        "whitelist": "config/company_whitelist.json",
+        "company_map": "config/lin_fund_companies.json",
+        "locked_exempt_codes": ["519212", "008134", "026997", "968048", "006373", "027677"],
+    }
+    old_h = [
+        {"code": "202019", "name": "南方策略优化混合", "weight": 50.0, "kind": "fund", "market": "fund"},
+    ]
+    new_h = [
+        {"code": "519212", "name": "万家宏观择时多策略A", "weight": 50.0, "kind": "fund", "market": "fund"},
+        {"code": "968048", "name": "摩根亚洲股息人民币累计", "weight": 50.0, "kind": "fund", "market": "fund"},
+    ]
+    events = {
+        "lin": [
+            {"date": "2026-12-31", "holdings": old_h, "changes": ["建账"], "reason": "建账"},
+            {"date": "2027-01-04", "holdings": new_h, "changes": ["锁定六只"], "reason": "锁定六只"},
+        ]
+    }
+    prices = {
+        "202019": _bars([(d, 2.0, 2.0) for d in cal]),
+        "519212": _bars([(d, 3.0, 3.0) for d in cal]),
+        # 968048 缺 2027-01-05 净值，2027-01-06 恢复
+        "968048": _bars([("2026-12-31", 17.55, 17.55), ("2027-01-04", 17.60, 17.60), ("2027-01-06", 17.70, 17.70)]),
+    }
+    res = engine.simulate(rules, events, prices, cal)
+    buys_519 = [t for t in res["trades"] if t["code"] == "519212" and t["side"] == "buy"]
+    buys_968 = [t for t in res["trades"] if t["code"] == "968048" and t["side"] == "buy"]
+    assert len(buys_519) == 1 and buys_519[0]["date"] == "2027-01-05", buys_519
+    assert len(buys_968) == 1 and buys_968[0]["date"] == "2027-01-06", buys_968
+    assert "净值缺失" in buys_968[0]["note"] and "2027-01-05" in buys_968[0]["note"], buys_968[0]
+    assert not res["blocked"]["lin"], res["blocked"]
+    assert not res["pending_sleeve"]["lin"], res["pending_sleeve"]
+
+
+def test_overseas_fund_nav_parsers():
+    import market
+    sina_payload = {
+        "result": {
+            "status": {"code": 0},
+            "data": {
+                "total_num": "2",
+                "data": [
+                    {"fbrq": "2026-12-30 00:00:00", "jjjz": "17.55", "ljjz": "17.55"},
+                    {"fbrq": "2026-12-29 00:00:00", "jjjz": "17.64", "ljjz": "17.64"},
+                ],
+            },
+        }
+    }
+    rows, total = market._parse_sina_fund_nav(sina_payload)
+    bars = market._bars_from_fund_rows(rows)
+    assert total == 2 and len(bars) == 2 and bars[-1]["date"] == "2026-12-30" and abs(bars[-1]["close"] - 17.55) < 1e-6
+
+    html_sample = 'var dwJZChartData = eval({"dataList":[{"x":1798473600000,"y":17.64},{"x":1798560000000,"y":17.55}]});'
+    obars = market._parse_overseas_eastmoney_nav(html_sample)
+    assert len(obars) == 2 and obars[-1]["date"] == "2026-12-30" and abs(obars[-1]["close"] - 17.55) < 1e-6
+
 CASES = [
     ("未建账不产生净值", test_null_start_date),
     ("A股T+1", test_t_plus_one),
@@ -1126,6 +1211,9 @@ CASES = [
     ("区间破坏只展示不调仓", test_band_breach_is_display_only),
     ("空仓与缺数据不编造持仓", test_ledger_does_not_invent_positions),
     ("行业标签只搬运不猜测", test_industry_label_passthrough_does_not_guess),
+    ("林部锁定六只定向例外不放宽全局门槛", test_lin_locked_exempt_codes_only),
+    ("场外基金缺净值顺延次日自动补买", test_fund_missing_nav_defers_and_retries),
+    ("互认基金新浪与海外专页净值解析", test_overseas_fund_nav_parsers),
 ]
 
 

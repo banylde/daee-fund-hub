@@ -225,7 +225,7 @@ def _buy(book, code, shares, open_px, day, costs, since, trades, reason, fx_seri
     book.lots.setdefault(code, []).append(Lot(shares, per, day))
     note = reason or "按目标权重买入"
     if since and since != day:
-        note = "涨停开盘买不进，自 %s 顺延" % since
+        note = ("净值缺失，自 %s 顺延" if kind == "fund" else "涨停开盘买不进，自 %s 顺延") % since
     trades.append({
         "date": day, "sleeve": book.id, "code": code, "name": meta.get("name") or code,
         "side": "buy", "shares": shares, "open": open_px, "price": fill,
@@ -264,7 +264,7 @@ def _sell(book, code, shares, open_px, day, costs, since, trades, reason, calend
             lots.pop(0)
     note = reason or "调出或降权卖出"
     if since and since != day:
-        note = "跌停开盘卖不出，自 %s 顺延" % since
+        note = ("净值缺失，自 %s 顺延" if kind == "fund" else "跌停开盘卖不出，自 %s 顺延") % since
     trades.append({
         "date": day, "sleeve": book.id, "code": code, "name": meta.get("name") or code,
         "side": "sell", "shares": shares, "open": open_px, "price": fill,
@@ -324,6 +324,8 @@ def rebalance_sleeve(book, day, target, prices, fx_series, costs, fill_cfg, cale
         if code in plan and plan[code]["shares"] is None:
             if have:
                 blocks[code] = "开盘价或净值缺失"
+                if (book.meta.get(code) or {}).get("kind") == "fund":
+                    blocked.setdefault(code, day)
             continue
         want = 0.0 if code not in plan else plan[code]["shares"]
         if have <= want + EPS:
@@ -349,6 +351,8 @@ def rebalance_sleeve(book, day, target, prices, fx_series, costs, fill_cfg, cale
         name = (book.meta.get(code) or {}).get("name") or ""
         if open_px is None:
             blocks[code] = "开盘价或净值缺失"
+            if kind == "fund":
+                blocked.setdefault(code, day)
             continue
         up, down = limit_prices(prev, code, name, kind)
         if down is not None and open_px <= down + EPS:
@@ -363,20 +367,26 @@ def rebalance_sleeve(book, day, target, prices, fx_series, costs, fill_cfg, cale
     # 再买
     for code in sorted(plan):
         item = plan[code]
+        kind = (book.meta.get(code) or {}).get("kind") or "ashare_stock"
         if item["shares"] is None:
             blocks[code] = "开盘价或净值缺失"
+            if kind == "fund":
+                blocked.setdefault(code, day)
             continue
         have = book.shares(code)
         need = item["shares"] - have
-        kind = (book.meta.get(code) or {}).get("kind") or "ashare_stock"
         need = _round_lot(need, lot_of(code, kind))
         if need <= EPS:
+            if code not in blocks:
+                blocked.pop(code, None)
             continue
         quote = _quote(prices, code, day)
         open_px, prev = _mark_price(quote, "open"), quote.get("prev")
         name = (book.meta.get(code) or {}).get("name") or ""
         if open_px is None:
             blocks[code] = "开盘价或净值缺失"
+            if kind == "fund":
+                blocked.setdefault(code, day)
             continue
         up, down = limit_prices(prev, code, name, kind)
         if up is not None and open_px + EPS >= up:
@@ -405,6 +415,9 @@ def rebalance_sleeve(book, day, target, prices, fx_series, costs, fill_cfg, cale
             continue
         _buy(book, code, take, open_px, day, costs, blocked.get(code), trades, reason, fx_series)
         blocked.pop(code, None)
+    for stale_code in list(blocked):
+        if stale_code not in blocks and stale_code not in plan and book.shares(stale_code) <= EPS:
+            blocked.pop(stale_code, None)
     return blocks
 
 

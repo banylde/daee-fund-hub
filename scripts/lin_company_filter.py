@@ -37,13 +37,21 @@ def filter_holdings(holdings, rules):
     whitelist, cmap, cfg = load_from_rules(rules)
     if not cfg.get("enabled"):
         return list(holdings or []), []
+    exempt = {str(c).strip() for c in (cfg.get("locked_exempt_codes") or []) if str(c).strip()}
     kept, dropped = [], []
     for h in holdings or []:
         code = str(h.get("code") or "").strip()
         company = company_of(code, cmap)
         chk = company_gate.check(company, whitelist)
         item = dict(h)
-        if not chk["pass"]:
+        if code in exempt:
+            if chk.get("matched") or company:
+                item["company"] = chk.get("matched") or company
+            if chk.get("rank") is not None:
+                item["company_rank"] = chk.get("rank")
+            item["company_gate_exempt"] = True
+            kept.append(item)
+        elif not chk["pass"]:
             dropped.append({
                 "code": code,
                 "name": h.get("name"),

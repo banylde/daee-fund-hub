@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -235,11 +236,99 @@ def fetch_kline(code, market=None, kind=None, lmt=80):
     return [], "; ".join(errors) if errors else "无日K"
 
 
+def _bars_from_fund_rows(rows):
+    by_day = {}
+    for row in rows or []:
+        if not row or len(row) < 2:
+            continue
+        day = str(row[0])[:10]
+        if len(day) != 10:
+            continue
+        try:
+            nav = float(row[1])
+            acc = float(row[2]) if len(row) > 2 and row[2] not in (None, "") else nav
+        except (TypeError, ValueError):
+            continue
+        if nav <= 0:
+            continue
+        by_day[day] = (nav, acc)
+    bars, prev = [], None
+    for day in sorted(by_day):
+        nav, acc = by_day[day]
+        bars.append({
+            "date": day, "open": nav, "close": nav, "high": nav, "low": nav,
+            "prev": prev, "acc": acc,
+        })
+        prev = nav
+    return bars
+
+
+def _parse_sina_fund_nav(payload):
+    node = ((payload or {}).get("result") or {}).get("data") or {}
+    lst = node.get("data") or []
+    rows = []
+    for x in lst:
+        day = str(x.get("fbrq") or "")[:10]
+        dw = x.get("jjjz")
+        lj = x.get("ljjz")
+        if not day or dw in (None, ""):
+            continue
+        rows.append([day, dw, lj if lj not in (None, "") else dw])
+    try:
+        total = int(node.get("total_num") or 0)
+    except (TypeError, ValueError):
+        total = len(rows)
+    return rows, total
+
+
+def _fetch_sina_fund_nav(code, pages=6, lookback_days=240):
+    end = dt.datetime.now(BJ).date()
+    start = end - dt.timedelta(days=lookback_days)
+    rows = []
+    for page in range(1, pages + 1):
+        url = (
+            "https://stock.finance.sina.com.cn/fundInfo/api/openapi.php/"
+            "CaihuiFundInfoService.getNav?callback=&symbol=%s&datefrom=%s&dateto=%s&page=%d"
+            % (code, start.isoformat(), end.isoformat(), page)
+        )
+        data = get_json(url, headers={"Referer": "https://stock.finance.sina.com.cn/"})
+        chunk, total = _parse_sina_fund_nav(data)
+        if not chunk:
+            break
+        rows.extend(chunk)
+        if total and len(rows) >= total:
+            break
+    return _bars_from_fund_rows(rows), "sina-fund-nav"
+
+
+def _parse_overseas_eastmoney_nav(html_text):
+    m = re.search(r"dwJZChartData\s*=\s*eval\((\{.*?\})\);", html_text or "", re.S)
+    if not m:
+        return []
+    arr = (json.loads(m.group(1)) or {}).get("dataList") or []
+    rows = []
+    for x in arr:
+        ts = x.get("x")
+        val = x.get("y")
+        if ts is None or val in (None, ""):
+            continue
+        day = dt.datetime.fromtimestamp(float(ts) / 1000.0, BJ).date().isoformat()
+        rows.append([day, val, val])
+    return _bars_from_fund_rows(rows)
+
+
+def _fetch_overseas_eastmoney_nav(code):
+    url = "https://overseas.1234567.com.cn/f10/FundJz/%s" % code
+    text = get(url, headers={"Referer": "https://overseas.1234567.com.cn/%s" % code})
+    return _parse_overseas_eastmoney_nav(text), "eastmoney-overseas-jz"
+
+
 def fetch_fund_nav(code, pages=4):
     key = "fund-%s.json" % code
     cached = cache_get(key)
     if cached and cached.get("bars"):
         return cached["bars"], cached.get("source") or "cache"
+    errors = []
     rows = []
     try:
         for page in range(1, pages + 1):
@@ -257,24 +346,30 @@ def fetch_fund_nav(code, pages=4):
                 lj = x.get("LJJZ")
                 if not day or dw in (None, ""):
                     continue
-                nav = float(dw)
-                acc = float(lj) if lj not in (None, "") else nav
-                rows.append([day, nav, acc])
-        rows.sort(key=lambda r: r[0])
+                rows.append([day, dw, lj if lj not in (None, "") else dw])
         # 基金按公布净值成交：开盘、收盘都用单位净值；累计净值用于标注分红缺口。
-        bars, prev = [], None
-        for day, nav, acc in rows:
-            bars.append({
-                "date": day, "open": nav, "close": nav, "high": nav, "low": nav,
-                "prev": prev, "acc": acc,
-            })
-            prev = nav
+        bars = _bars_from_fund_rows(rows)
         if len(bars) >= 2:
             cache_put(key, {"source": "eastmoney-lsjz", "bars": bars})
             return bars, "eastmoney-lsjz"
+        errors.append("lsjz 无净值")
     except Exception as exc:
-        return [], "lsjz 失败: %s" % exc
-    return [], "lsjz 无净值"
+        errors.append("lsjz 失败: %s" % exc)
+
+    # 互认基金（如 968048）普通 lsjz 接口无数据，改走新浪财经与天天基金海外专页（人民币净值，不乘汇率，不用移动端接口）。
+    for loader in (
+        lambda: _fetch_sina_fund_nav(code),
+        lambda: _fetch_overseas_eastmoney_nav(code),
+    ):
+        try:
+            bars, src = loader()
+            if len(bars) >= 2:
+                cache_put(key, {"source": src, "bars": bars})
+                return bars, src
+            errors.append("%s 无净值" % src)
+        except Exception as exc:
+            errors.append(str(exc))
+    return [], "; ".join(errors) if errors else "lsjz 无净值"
 
 
 def fetch_spot_fx():
